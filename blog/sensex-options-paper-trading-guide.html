@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BSE Sensex Options Paper Trading Guide: Greeks, Option Chain &amp; SL/TP | BB Sensex</title>
+  <meta name="description" content="Learn how to read a 45-strike BSE Sensex option chain, understand Delta, Theta, Gamma, and Vega Greeks, and practice auto SL/TP risk management inside BB Sensex Paper Trading.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://aviraajdigitech.com/blog/sensex-options-paper-trading-guide.html">
+
+  <link rel="icon" type="image/png" href="../assets/bb-sensex-favicon-64.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"></noscript>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+  <link rel="stylesheet" href="../css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "BSE Sensex Options Paper Trading Guide: Greeks, 45-Strike Chain & SL/TP",
+    "datePublished": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "author": { "@type": "Organization", "name": "Aviraaj Digitech" },
+    "publisher": { "@type": "Organization", "name": "Aviraaj Digitech", "logo": { "@type": "ImageObject", "url": "https://aviraajdigitech.com/assets/logo.webp" } },
+    "mainEntityOfPage": "https://aviraajdigitech.com/blog/sensex-options-paper-trading-guide.html"
+  }
+  </script>
+</head>
+<body>
+  <div class="ambient-bg"><div class="ambient-blob-1"></div><div class="ambient-blob-2"></div><div class="bg-grid-pattern"></div></div>
+  <a href="https://wa.me/918410625142" target="_blank" rel="noopener noreferrer" class="floating-whatsapp-btn" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+  <header>
+    <nav class="navbar scrolled" id="navbar" data-always-scrolled="true">
+      <div class="nav-container">
+        <a href="../index.html" class="brand-logo"><div class="brand-icon-box">AR</div><div class="brand-text"><span class="brand-name">AVIRAAJ</span><span class="brand-tagline">DIGITECH</span></div></a>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="../projects.html" class="nav-link">Apps</a></li>
+          <li><a href="../blog.html" class="nav-link active">Blog</a></li>
+          <li><a href="../services.html" class="nav-link">Services</a></li>
+          <li><a href="../about.html" class="nav-link">About</a></li>
+          <li><a href="../contact.html" class="nav-cta-btn"><i class="fas fa-paper-plane"></i> Contact Us</a></li>
+        </ul>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation" aria-expanded="false"><i class="fas fa-bars"></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumbs"><a href="../index.html">Home</a> <span>/</span> <a href="../blog.html">Blog</a> <span>/</span> <span>Sensex Options Guide</span></div>
+        <span class="badge-tag">BB Sensex • Educational</span>
+        <h1 class="page-hero-title" style="max-width:900px; margin:0 auto 0.9rem;">BSE Sensex Options Paper Trading Guide: <span class="text-gold-gradient">Greeks, Option Chain &amp; SL/TP</span></h1>
+        <p class="page-hero-subtitle">Published Jan 2, 2027 • 7 min read • Learn options safely with zero capital risk</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="article-layout">
+          <article class="article-card">
+            <p>Index options move rapidly — especially on expiry days. Before studying real markets, practicing inside a dedicated simulator like <strong><a href="../bb-sensex.html">BB Sensex Paper Trading</a></strong> helps you see exactly how premiums respond to index direction, time decay, and volatility.</p>
+
+            <h2>1. Reading the 45-Strike Option Chain</h2>
+            <p>A live Sensex option chain arranges <strong>Call Options (CE)</strong> on one side and <strong>Put Options (PE)</strong> on the other, centered around the <strong>At-The-Money (ATM)</strong> strike. BB Sensex displays 22 Out-of-The-Money strikes above and 22 below ATM so you can compare liquidity and pricing across the chain.</p>
+
+            <h2>2. The 4 Option Greeks Explained Simply</h2>
+            <ul>
+              <li><strong>Delta (Δ):</strong> Estimates how much the option premium moves when Sensex moves 1 point. ATM options sit near ±0.50 Delta.</li>
+              <li><strong>Theta (Θ):</strong> Measures time decay per day. Near expiry, Theta accelerates — punishing option buyers who hold flat positions.</li>
+              <li><strong>Gamma (Γ):</strong> Shows how quickly Delta changes as the index moves. Highest near ATM on expiry days.</li>
+              <li><strong>Vega (ν):</strong> Tracks sensitivity to changes in implied volatility (IV).</li>
+            </ul>
+
+            <h2>3. Why Auto SL / TP Matters in Virtual Practice</h2>
+            <p>The biggest myth in paper trading is treating virtual money casually. Always place a <strong>Stop-Loss (SL)</strong> and <strong>Target Price (TP)</strong> immediately upon entry so your mind learns disciplined exits rather than hoping losing trades bounce back.</p>
+
+            <h2>4. Common Beginner Mistakes to Avoid</h2>
+            <ol>
+              <li>Buying far Out-of-The-Money (OTM) strikes purely because the premium looks cheap.</li>
+              <li>Ignoring Theta decay during sideways lunchtime sessions.</li>
+              <li>Averaging down on losing option positions instead of respecting your stop-loss.</li>
+            </ol>
+
+            <div class="article-callout blue">
+              <strong>Important Notice:</strong> BB Sensex is strictly a virtual paper-trading simulator for learning. Aviraaj Digitech is not SEBI registered and provides no investment advice or real brokerage services.
+            </div>
+          </article>
+
+          <aside class="article-sidebar">
+            <div class="sidebar-card">
+              <h4>Try BB Sensex Free</h4>
+              <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:1rem;">45-strike live option chain, Greeks, auto SL/TP &amp; virtual leaderboard.</p>
+              <a href="https://play.google.com/store/apps/details?id=com.sensex.papertrading" target="_blank" rel="noopener noreferrer" class="btn-playstore" style="width:100%; justify-content:center; margin-bottom:0.6rem;">
+                <i class="fab fa-google-play"></i>
+                <div class="btn-playstore-text"><span class="small">GET IT ON</span><span class="big">Google Play</span></div>
+              </a>
+              <a href="../bb-sensex.html" class="btn-secondary-glass" style="width:100%; justify-content:center;">App Overview →</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container"><div class="footer-bottom" style="padding-top:0; border-top:none;"><div>© 2027 Aviraaj Digitech. All rights reserved. D-U-N-S® Registered Organization.</div><div class="footer-legal-links"><a href="../index.html">Home</a><a href="../blog.html">Blog</a><a href="../bb-sensex-privacy-policy.html">BB Sensex Policy</a><a href="../bb-sensex-delete-account.html">Delete Account</a></div></div></div></footer>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

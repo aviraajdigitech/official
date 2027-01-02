@@ -22,8 +22,14 @@
   <meta property="og:site_name" content="Aviraaj Digitech">
 
   <!-- Favicon & Icons -->
-  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="icon" type="image/png" href="assets/favicon-64.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"></noscript>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
   <link rel="stylesheet" href="css/style.css">
 
   <!-- Schema.org Rich Structured Data (TechArticle + SoftwareApplication + FAQPage) -->
@@ -118,7 +124,7 @@
 
   <!-- Header Navigation -->
   <header>
-    <nav class="navbar scrolled" id="navbar">
+    <nav class="navbar scrolled" id="navbar" data-always-scrolled="true">
       <div class="nav-container">
         <a href="index.html" class="brand-logo">
           <div class="brand-icon-box">AR</div>
@@ -130,11 +136,10 @@
 
         <ul class="nav-menu" id="navMenu">
           <li><a href="index.html" class="nav-link">Home</a></li>
-          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="projects.html" class="nav-link active">Apps</a></li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
           <li><a href="services.html" class="nav-link">Services</a></li>
-          <li><a href="projects.html" class="nav-link">Live Projects</a></li>
-          <li><a href="paper-trading.html" class="nav-link">Paper Trading App</a></li>
-          <li><a href="crypto-simulator.html" class="nav-link active" style="color:var(--tech-blue);">Crypto Simulator</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
           <li><a href="contact.html" class="nav-cta-btn"><i class="fas fa-paper-plane"></i> Contact Us</a></li>
         </ul>
 
@@ -269,7 +274,7 @@
             
             <!-- App Card Widget -->
             <div style="background:#FFFFFF; border:1px solid var(--border-subtle); border-radius:var(--radius-xl); padding:2rem; box-shadow:var(--shadow-lg); text-align:center;">
-              <img src="assets/bullbear-pro-game.png" alt="BearBull Crypto Simulator" style="max-width:100%; border-radius:14px; box-shadow:0 8px 20px rgba(0,0,0,0.15); margin-bottom:1.25rem;">
+              <img src="assets/bullbear-pro-game.webp" alt="BearBull Crypto Simulator" width="333" height="720" loading="lazy" decoding="async" style="max-width:100%; height:auto; border-radius:14px; box-shadow:0 8px 20px rgba(0,0,0,0.15); margin-bottom:1.25rem;">
               
               <span class="badge-playstore-live" style="margin-bottom:0.75rem;"><i class="fab fa-google-play"></i> Verified Play Store App</span>
               <h3 style="font-family:var(--font-heading); font-size:1.35rem; font-weight:800; margin-bottom:0.25rem;">BearBull : Crypto Simulator</h3>
@@ -338,7 +343,7 @@
           </div>
           <p>Pioneering next-generation financial technologies, mobile applications live on Google Play, and high-performance digital ecosystems.</p>
           <div style="display:inline-flex; align-items:center; gap:0.5rem; background:rgba(255,255,255,0.05); padding:0.4rem 0.8rem; border-radius:20px; font-size:0.75rem; border:1px solid rgba(255,255,255,0.1);">
-            <span style="color:#10B981;">●</span> Govt. MSME Registered Enterprise
+            <i class="fas fa-globe" style="color:#38BDF8;"></i> D-U-N-S® Registered Organization
           </div>
         </div>
 
@@ -376,7 +381,7 @@
       </div>
 
       <div class="footer-bottom">
-        <div>© 2026 Aviraaj Digitech. All rights reserved. Registered MSME Enterprise, Govt. of India.</div>
+        <div>© 2027 Aviraaj Digitech. All rights reserved. D-U-N-S® Registered Organization.</div>
         <div class="footer-legal-links">
           <a href="privacy.html">Privacy Policy</a>
           <a href="terms.html">Terms of Service</a>
@@ -388,6 +393,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js" defer></script>
 </body>
 </html>

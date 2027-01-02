@@ -83,6 +83,7 @@
             <strong>Support Response Window:</strong> Within 48–72 Hours (Email &amp; WhatsApp Support)<br>
             <strong>BB Sensex Dedicated Policy:</strong> <a href="bb-sensex-privacy-policy.html" style="color:var(--primary-gold-dark); font-weight:700;">bb-sensex-privacy-policy.html</a> | <a href="bb-sensex-delete-account.html" style="color:#EF4444; font-weight:700;">Account Deletion</a><br>
             <strong>Covered Digital Assets &amp; Applications:</strong> 
+            <strong>Aviraaj QR</strong> (All-in-One QR Studio, Visiting Card Maker &amp; Offline Scanner / Package: <code>com.aviraajdigitech.upiqr</code>),
             <strong>Ant Warriors: Battle Strategy</strong> (Real-Time Strategy &amp; Swarm Battle Game / Package: <code>com.antwarriors.game</code>),
             <strong>AstroDraw AI</strong> (Daily Tarot, Vedic Horoscope &amp; AI Guidance App / Package: <code>com.aviraaj.astrodraw</code>),
             <strong>GTA 6 Map: Codes &amp; Guide</strong> (Unofficial Gaming Companion &amp; Reference Utility / Package: <code>com.aviraaj.gta</code>),
@@ -199,7 +200,21 @@
             <li><strong>Zero Sensitive Device Permissions:</strong> USPass does NOT request Camera, Microphone, GPS Location, Contacts, SMS, or External Storage permissions.</li>
           </ul>
 
-          <h2>10. Universal Disclosures for All Present &amp; Future Applications (Astrology, Utilities &amp; Lifestyle)</h2>
+          <h2 id="aviraaj-qr">10. Disclosures for "Aviraaj QR" (QR Studio, Visiting Card Maker &amp; Scanner)</h2>
+          <p>
+            For users of <strong>Aviraaj QR</strong> (Package: <code>com.aviraajdigitech.upiqr</code>), our app follows a strict <strong>On-Device, Local-First &amp; Privacy-Protected</strong> architecture:
+          </p>
+          <ul>
+            <li><strong>No Account or Registration Required:</strong> You can generate UPI, URL, Wi-Fi, WhatsApp, vCard 3.0, and Text QR codes, design 300-DPI business visiting cards, and scan QR codes without creating an account, signing in, or providing an email address or phone number.</li>
+            <li><strong>100% Local Processing &amp; Storage:</strong> All QR code contents, saved UPI profiles/VPAs, business card details, custom logos, and Diamond wallet balances are processed and stored <strong>locally on your device</strong>. Aviraaj Digitech does NOT upload, collect, store, or inspect your UPI IDs, Wi-Fi passwords, contact cards, or scanned QR data on external servers.</li>
+            <li><strong>Optional Camera Permission (On-Device Scanner Only):</strong> <code>android.permission.CAMERA</code> is requested strictly at runtime <em>only</em> when you tap the Scan QR button, with a clear in-app rationale. Scanning runs 100% offline on-device via <strong>CameraX &amp; ZXing</strong> — no camera frames or images are recorded or transmitted.</li>
+            <li><strong>Gallery Image Scan &amp; Legacy Storage:</strong> On Android 10+, scanning a QR from your gallery uses the system <strong>Photo Picker</strong> with <strong>zero storage permission</strong>. Legacy <code>android.permission.WRITE_EXTERNAL_STORAGE</code> (<code>maxSdkVersion="28"</code>) is declared strictly for saving exported PNG/PDF files on older Android 7–9 devices.</li>
+            <li><strong>Screen-Capture Protection (<code>FLAG_SECURE</code>):</strong> To protect sensitive UPI IDs and visiting card previews from unauthorized capture, the app enables Android <code>FLAG_SECURE</code> and uses the normal install-time <code>DETECT_SCREEN_CAPTURE</code> permission on Android 14+ solely to display a friendly local notice.</li>
+            <li><strong>Advertising (No Interstitial Ads):</strong> Aviraaj QR integrates <strong>Google AdMob</strong> solely for an anchored adaptive banner (hidden when offline) and optional opt-in rewarded video ads to earn virtual Diamonds for PNG/PDF exports and sharing (disclosed in Section 11 below). It uses <strong>zero interstitial popup ads</strong>.</li>
+            <li><strong>UPI Payment Disclaimer:</strong> Aviraaj QR only generates standard UPI QR codes and parses scanned links locally. It is NOT a bank, wallet, PSP, or payment processor and never handles real money, bank logins, or UPI PINs.</li>
+          </ul>
+
+          <h2>10A. Universal Disclosures for All Present &amp; Future Applications (Astrology, Utilities &amp; Lifestyle)</h2>
           <p>
             To eliminate ambiguity and uphold developer transparency for all current and future releases under the <strong>Aviraaj Digitech</strong> developer portfolio (including <strong>Astrology, Kundli, Daily Horoscope, and Vedic Lifestyle</strong> applications, as well as educational and exam-practice tools):
           </p>
@@ -251,8 +266,8 @@
             <li><code>android.permission.INTERNET</code>: Required solely to load advertising assets via the Google AdMob SDK, optional AI responses, optional offline language packs, referenced visual assets over HTTPS, and optional cloud sync features.</li>
             <li><code>android.permission.ACCESS_NETWORK_STATE</code>: Required to verify whether an active internet connection is available before attempting to load an ad, practice session, or cloud response.</li>
             <li><code>com.google.android.gms.permission.AD_ID</code>: Required by Google Mobile Ads SDK for standard Android Advertising ID access for ad serving, frequency capping, and fraud prevention (along with <code>android.permission.ACCESS_ADSERVICES_AD_ID</code> where applicable on newer Android versions).</li>
-            <li><code>android.permission.VIBRATE</code>: Utilized in applicable apps/games to deliver subtle haptic tactile feedback during interactions, dialer keypad clicks, or button taps (can be toggled in settings).</li>
-            <li><strong>No Dangerous Permissions:</strong> We do NOT request permissions for Camera, Microphone, GPS Location, Contacts, SMS, or External Storage.</li>
+            <li><code>android.permission.VIBRATE</code>: Utilized in applicable apps/games to deliver subtle haptic tactile feedback during interactions, dialer keypad clicks, scan confirmations, or button taps (can be toggled in settings).</li>
+            <li><strong>Optional App-Specific Permissions:</strong> For apps with an explicit QR scanner feature (such as <strong>Aviraaj QR</strong>), <code>android.permission.CAMERA</code> is requested at runtime only when scanning QR codes on-device (offline), <code>DETECT_SCREEN_CAPTURE</code> displays a local Android 14+ privacy notice, and legacy <code>WRITE_EXTERNAL_STORAGE</code> (<code>maxSdkVersion="28"</code>) applies only on Android 7–9 for saving exports. We do NOT request Microphone, GPS Location, Contacts, or SMS permissions in our standard utility, exam, or game portfolio.</li>
           </ul>
 
           <h2>14. Purpose and Legal Grounds of Data Processing</h2>

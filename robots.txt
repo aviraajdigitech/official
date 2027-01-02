@@ -1,5 +1,8 @@
 User-agent: *
 Allow: /
 
+# AI & LLM Discovery
+# https://aviraajdigitech.com/llms.txt
+
 # Sitemaps
 Sitemap: https://aviraajdigitech.com/sitemap.xml

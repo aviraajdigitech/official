@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Complete BSE Sensex Options Paper Trading Handbook | BB Sensex</title>
+  <meta name="description" content="Master BSE SENSEX 30 options paper trading inside BB Sensex (com.sensex.papertrading). Learn the 45-strike option chain, lot size 20 math, Greeks (Delta, Theta, Gamma, Vega), auto SL/TP, trailing stops, and expiry-day routines with zero real-money risk.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://aviraajdigitech.com/blog/bb-sensex-options-trading-handbook.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://aviraajdigitech.com/blog/bb-sensex-options-trading-handbook.html">
+  <meta property="og:title" content="The Complete BSE Sensex Options Paper Trading Handbook | BB Sensex">
+  <meta property="og:description" content="Deep tactical guide to reading the 45-strike SENSEX option chain, computing Delta/Theta/Gamma/Vega P&amp;L for lot size 20, managing expiry decay, and practicing disciplined auto SL/TP inside BB Sensex.">
+  <meta property="og:image" content="https://aviraajdigitech.com/assets/bb-sensex-logo.webp">
+  <meta property="og:site_name" content="Aviraaj Digitech">
+
+  <link rel="icon" type="image/png" href="../assets/favicon-64.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap"></noscript>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+  <link rel="stylesheet" href="../css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://aviraajdigitech.com/blog/bb-sensex-options-trading-handbook.html#article",
+        "headline": "The Complete BSE Sensex Options Paper Trading Handbook",
+        "description": "A comprehensive practitioner handbook for learning BSE SENSEX 30 options, reading a 45-strike live option chain, applying Delta/Theta/Gamma/Vega with lot size 20 math, and building disciplined SL/TP execution inside BB Sensex Paper Trading App.",
+        "image": "https://aviraajdigitech.com/assets/bb-sensex-logo.webp",
+        "datePublished": "2027-01-02",
+        "dateModified": "2027-01-02",
+        "author": { "@type": "Organization", "name": "Aviraaj Digitech", "url": "https://aviraajdigitech.com" },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Aviraaj Digitech",
+          "logo": { "@type": "ImageObject", "url": "https://aviraajdigitech.com/assets/logo.webp" }
+        },
+        "mainEntityOfPage": "https://aviraajdigitech.com/blog/bb-sensex-options-trading-handbook.html"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does BB Sensex Paper Trading use real money or connect to a stockbroker?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. BB Sensex (com.sensex.papertrading) is a 100% virtual paper-trading simulator built strictly for education and skill practice. It does not accept deposits, process withdrawals, connect to real demat accounts, or route live exchange orders." }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the contract lot size used for Sensex options examples in this guide?",
+            "acceptedAnswer": { "@type": "Answer", "text": "All worked numerical examples in this handbook use a fixed lot size of 20 units per Sensex option contract, meaning every ₹1 change in option premium changes your profit or loss by ₹20 per lot." }
+          },
+          {
+            "@type": "Question",
+            "name": "How many strikes does the BB Sensex live option chain show?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The live option chain displays 45 strikes in total: the central At-The-Money (ATM) strike plus 22 strikes above and 22 strikes below ATM, covering both Call (CE) and Put (PE) contracts." }
+          },
+          {
+            "@type": "Question",
+            "name": "What are virtual Ad Coins and mystery boxes inside BB Sensex?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Virtual Ad Coins and mystery boxes are in-app gamification rewards used solely inside the simulator to refill virtual practice capital or unlock training milestones. They have zero cash value and cannot be withdrawn or traded outside the app." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Aviraaj Digitech SEBI registered?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Aviraaj Digitech is a software development studio and D-U-N-S® Registered Organization. It is not a SEBI-registered broker, investment advisor, portfolio manager, or research analyst. Nothing in this handbook constitutes financial or trading advice." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="ambient-bg"><div class="ambient-blob-1"></div><div class="ambient-blob-2"></div><div class="bg-grid-pattern"></div></div>
+  <a href="https://wa.me/918410625142" target="_blank" rel="noopener noreferrer" class="floating-whatsapp-btn" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+  <header>
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="../index.html" class="brand-logo">
+          <div class="brand-icon-box">AR</div>
+          <div class="brand-text">
+            <span class="brand-name">AVIRAAJ</span>
+            <span class="brand-tagline">DIGITECH</span>
+          </div>
+        </a>
+
+        <div class="nav-pill-shell" id="navPillShell">
+          <ul class="nav-menu" id="navMenu">
+            <li><a href="../index.html" class="nav-link"><i class="fas fa-house"></i> Home</a></li>
+            <li><a href="../projects.html" class="nav-link"><i class="fas fa-grid-2"></i> Apps</a></li>
+            <li><a href="../exam-prep-apps.html" class="nav-link"><i class="fas fa-graduation-cap"></i> Exams</a></li>
+            <li><a href="../games.html" class="nav-link"><i class="fas fa-gamepad"></i> Games</a></li>
+            <li><a href="../blog.html" class="nav-link active"><i class="fas fa-book-open"></i> Blog</a></li>
+            <li><a href="../services.html" class="nav-link"><i class="fas fa-layer-group"></i> Services</a></li>
+            <li><a href="../about.html" class="nav-link"><i class="fas fa-compass"></i> About</a></li>
+          </ul>
+        </div>
+
+        <div class="nav-right-controls">
+          <button type="button" class="drop-switch" role="switch" aria-checked="false" aria-label="Toggle studio dark mode" title="Light / Obsidian theme">
+            <span class="drop-switch-icons" aria-hidden="true"><i class="fas fa-sun"></i><i class="fas fa-moon"></i></span>
+            <span class="drop-knob"></span>
+          </button>
+          <a href="../contact.html" class="nav-cta-btn"><i class="fas fa-paper-plane"></i> <span>Contact</span></a>
+          <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumbs"><a href="../index.html">Home</a> <span>/</span> <a href="../blog.html">Blog</a> <span>/</span> <span>BB Sensex Options Handbook</span></div>
+        <div style="display:flex; justify-content:center; align-items:center; gap:0.75rem; flex-wrap:wrap; margin-bottom:1rem;">
+          <img src="../assets/bb-sensex-logo.webp" alt="BB Sensex App Icon" width="52" height="52" style="border-radius:14px; box-shadow:0 8px 20px rgba(0,0,0,0.22);">
+          <span class="badge-tag" style="margin:0;">BB Sensex • Options Pillar Guide</span>
+        </div>
+        <h1 class="page-hero-title" style="max-width:940px; margin:0 auto 0.9rem;">The Complete BSE Sensex Options <span class="text-gold-gradient">Paper Trading Handbook</span></h1>
+        <p class="page-hero-subtitle">Published Jan 2, 2027 • 18 min read • 45-strike chain, lot-size 20 math, Greeks, expiry decay &amp; auto SL/TP discipline</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="article-layout">
+          <article class="article-card">
+            <p>Most beginners do not blow up their first real options account because they picked the wrong market direction. They blow it up because they treated an option premium like a cheap lottery ticket instead of a decaying, leveraged mathematical contract tied to volatility, time remaining, and strike distance. When BSE SENSEX 30 moves 250 points in twelve minutes on an expiry afternoon, an At-The-Money Call can double and collapse back to half its value faster than a new trader can calculate their rupee risk.</p>
+
+            <p>That exact gap between textbook definitions and live-tick reality is why structured paper trading matters. Inside <strong><a href="../bb-sensex.html">BB Sensex: Paper Trading App</a></strong> (<code>com.sensex.papertrading</code>, available on <a href="https://play.google.com/store/apps/details?id=com.sensex.papertrading" target="_blank" rel="noopener noreferrer">Google Play</a>), you get a full BSE SENSEX 30 simulation sandbox with zero real-money exposure: a 45-strike live option chain, fixed lot sizing of 20 units, real-time Greeks, automated Stop-Loss (SL) and Target Price (TP) triggers, trailing stops, and virtual progression through Ad Coins and mystery boxes.</p>
+
+            <p>This handbook is built as a working desk reference, not a motivational brochure. Every formula is worked out to the rupee using lot size 20. You will find strike-selection tables, realistic trader scenarios that mirror both good execution and costly mistakes, an expiry-day hour-by-hour routine, a troubleshooting guide for common option-chain surprises, and a pre-trade checklist you can run before tapping Buy or Sell inside the simulator.</p>
+
+            <div class="article-callout blue">
+              <strong>SEBI &amp; Simulation Disclaimer:</strong> BB Sensex Paper Trading is strictly an educational virtual simulator. It does not accept real deposits, connect to live demat accounts, route real exchange orders, or allow cash withdrawals. Virtual balances, Ad Coins, and mystery box rewards carry zero monetary value. Aviraaj Digitech is a software studio and D-U-N-S® Registered Organization—not a SEBI-registered broker, research analyst, or investment advisor.
+            </div>
+
+            <nav class="article-toc" aria-label="Table of Contents">
+              <h4>Inside This Handbook</h4>
+              <ol>
+                <li><a href="#why-sensex-options">1. Why BSE SENSEX 30 Behaves Differently</a></li>
+                <li><a href="#option-chain-45">2. Reading the 45-Strike Option Chain</a></li>
+                <li><a href="#lot-size-20-math">3. Fixed Lot Size (20) &amp; P&amp;L Arithmetic</a></li>
+                <li><a href="#greeks-worked">4. The Four Greeks With Worked Examples</a></li>
+                <li><a href="#moneyness-comparison">5. ITM vs ATM vs OTM Trade-Offs</a></li>
+                <li><a href="#auto-sl-tp-trailing">6. Auto SL/TP &amp; Trailing Stop Mechanics</a></li>
+                <li><a href="#expiry-day-decay">7. Expiry-Day Theta Decay Hour by Hour</a></li>
+                <li><a href="#trader-scenarios">8. Three Realistic Sensex Trade Walkthroughs</a></li>
+                <li><a href="#ad-coins-mystery-boxes">9. Using Virtual Ad Coins &amp; Mystery Boxes Wisely</a></li>
+                <li><a href="#daily-routine">10. Repeatable Paper-Trading Session Routine</a></li>
+                <li><a href="#mistakes-troubleshooting">11. Common Mistakes &amp; Troubleshooting</a></li>
+                <li><a href="#pre-trade-checklist">12. Pre-Trade Checklist &amp; FAQs</a></li>
+              </ol>
+            </nav>
+
+            <h2 id="why-sensex-options">1. Why BSE SENSEX 30 Behaves Differently</h2>
+            <p>BSE SENSEX 30 tracks thirty large, heavily traded Indian companies across banking, IT, energy, consumer goods, and telecom. Because the index headline value sits far higher numerically than smaller benchmark indices—often around the 75,000 to 82,000 zone—its absolute point swings look dramatic on screen even when the percentage move is completely ordinary.</p>
+
+            <p>A 0.50% move on a 80,000 index equals 400 full points. On a 100-point strike spacing grid, a single 0.50% intraday push shifts the index across four consecutive option strikes. That mathematical scale catches newcomers off guard when they migrate from equity charts or smaller indices: an option that was four strikes Out-of-The-Money at 10:15 AM can become At-The-Money before lunch simply because the heavyweights rotated together.</p>
+
+            <p>Three practical realities define Sensex option behavior during practice sessions:</p>
+            <ul>
+              <li><strong>Heavyweight concentration drives bursts:</strong> A sudden 1.8% rally in the top three banking or energy constituents can pull the entire index 180 points higher even when mid-cap breadth looks sleepy. Always remind yourself that you are trading a weighted basket, not a democratic average.</li>
+              <li><strong>Premium swings are amplified on expiry sessions:</strong> When hours remain instead of days, time value drains rapidly from strikes outside the spot price while Gamma swells near ATM. This creates sharp whipsaws where a correct directional view can still lose money if timed twenty minutes too early.</li>
+              <li><strong>Rupee volatility per lot is substantial even with small prices:</strong> With a fixed lot size of 20, a ₹45 jump in option premium equals ₹900 per lot. Traders who stack five or ten lots casually in a simulator build terrible sizing habits that implode under real leverage.</li>
+            </ul>
+
+            <h2 id="option-chain-45">2. Reading the 45-Strike Live Option Chain</h2>
+            <p>The center of gravity inside BB Sensex is its <strong>45-strike live option chain</strong>. Rather than showing a cramped snippet of five strikes where you lose sight of broader positioning, the chain centers on the current <strong>At-The-Money (ATM)</strong> strike and fans out <strong>22 strikes upward and 22 strikes downward</strong>. With 100-point intervals, that spans roughly 4,400 points of index territory—2,200 points above spot and 2,200 points below—giving you full situational awareness from deep In-The-Money (ITM) stock-replacement contracts all the way out to far Out-of-The-Money (OTM) wings.</p>
+
+            <p>Read the table across from left to right as a mirror around the central strike column:</p>
+            <ul>
+              <li><strong>Left side — Call Options (CE):</strong> Contracts that gain value when Sensex moves upward. Calls below the ATM line are ITM (they carry intrinsic value plus time value). Calls above the ATM line are OTM (pure time and volatility value).</li>
+              <li><strong>Center — Strike Price Column:</strong> Highlighted row shows the ATM strike closest to the live Sensex spot level. Watching which row stays highlighted helps you gauge intraday range expansion at a glance.</li>
+              <li><strong>Right side — Put Options (PE):</strong> Contracts that gain value when Sensex moves downward. Here the mirror reverses: Puts above the ATM line are ITM, and Puts below the ATM line are OTM.</li>
+            </ul>
+
+            <p>Instead of staring blindly at the Last Traded Price (LTP) flashing green and red, scan these four structural clues every time you open the chain:</p>
+            <ol>
+              <li><strong>Bid–Ask Spread:</strong> Look at the gap between the highest buyer price and lowest seller price. Deep ITM or very far OTM strikes near the 20th–22nd outer rows often carry wider spreads. Entering at market on a wide spread puts you instantly underwater before the index even ticks.</li>
+              <li><strong>Put–Call Parity Sanity Check:</strong> At the ATM strike, Call LTP and Put LTP are typically close to each other when days to expiry remain (adjusted slightly for interest/cost-of-carry and synthetic futures basis). If ATM Calls are ₹480 and ATM Puts are ₹310, the market-implied forward sits significantly higher than spot—a useful sanity cue before assuming a strike is "cheap."</li>
+              <li><strong>Straddle Price as Expected Move:</strong> Add the ATM CE premium and ATM PE premium together. If Sensex is at 80,000 and the 80,000 CE trades at ₹340 while the 80,000 PE trades at ₹320, the combined straddle is ₹660. Roughly speaking, options traders are pricing a swing of about ±660 points (79,340 to 80,660) into expiry. Buying an 81,000 CE without a catalyst means betting on a move well beyond what the entire chain expects.</li>
+              <li><strong>Open Interest (OI) &amp; Volume Shifts:</strong> Heavy Call concentrations two or three strikes above spot often act like psychological speed bumps where sellers defend levels, while strong Put concentrations below spot flag areas where dip-buyers absorb selling—until a breakout forces short-covering that accelerates the move.</li>
+            </ol>
+
+            <h2 id="lot-size-20-math">3. Fixed Lot Size (20) &amp; P&amp;L Arithmetic</h2>
+            <p>Every single trade inside BB Sensex operates cleanly on a <strong>fixed lot size of 20</strong>. Memorize this conversion until it feels effortless:</p>
+            <p style="font-family:var(--font-mono); background:var(--bg-accent-light); padding:0.9rem 1.1rem; border-radius:10px; border:1px solid var(--border-subtle);"><strong>Rupee P&amp;L = (Exit Premium − Entry Premium) × 20 × Number of Lots</strong><br><strong>Notional Capital Deployed (Buyer) = Entry Premium × 20 × Number of Lots</strong></p>
+
+            <p>If you buy 1 lot of 80,000 CE at ₹280, your cash outlay is ₹280 × 20 = ₹5,600. If you exit at ₹335, you gain ₹55 per unit, or ₹55 × 20 = ₹1,100 profit (a +19.6% return on premium deployed). If you exit at ₹240, you lose ₹40 × 20 = ₹800 (−14.3%).</p>
+
+            <p>That simple table below shows how quickly dollar—well, rupee—exposure scales when beginners click "+" on lots without adjusting their stop-loss distance:</p>
+
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Lots Traded</th>
+                    <th>Total Quantity (Units)</th>
+                    <th>Rupee Value per ₹1 Move</th>
+                    <th>Capital at ₹250 Premium</th>
+                    <th>Loss on a ₹30 SL Hit</th>
+                    <th>Gain on a ₹60 TP Hit</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>1 Lot</td><td>20</td><td>₹20</td><td>₹5,000</td><td>−₹600</td><td>+₹1,200</td></tr>
+                  <tr><td>2 Lots</td><td>40</td><td>₹40</td><td>₹10,000</td><td>−₹1,200</td><td>+₹2,400</td></tr>
+                  <tr><td>5 Lots</td><td>100</td><td>₹100</td><td>₹25,000</td><td>−₹3,000</td><td>+₹6,000</td></tr>
+                  <tr><td>10 Lots</td><td>200</td><td>₹200</td><td>₹50,000</td><td>−₹6,000</td><td>+₹12,000</td></tr>
+                  <tr><td>25 Lots</td><td>500</td><td>₹500</td><td>₹1,25,000</td><td>−₹15,000</td><td>+₹30,000</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p>Notice the trap hidden in "cheap" options: suppose you have ₹50,000 of virtual capital and want to risk no more than 2% (₹1,000) on a single idea. With a ₹25 stop-loss on 1 lot, your risk is ₹25 × 20 = ₹500 (1% of account). With 2 lots, your risk is exactly ₹1,000 (2% of account). Even if you switch to a ₹40 OTM option, buying 10 lots just because ₹40 × 200 = ₹8,000 "feels small" exposes you to a total wipeout if expiry decay crushes it to ₹0—an 8× violation of your 2% risk rule.</p>
+
+            <h2 id="greeks-worked">4. The Four Greeks With Worked Numerical Examples</h2>
+            <p>Option Greeks sound intimidating in finance textbooks, yet on a live trading screen they answer only four everyday questions: <em>How fast does my premium move with Sensex? How much rent am I paying to hold this trade today? How quickly does my speed accelerate? And what happens if panic or calm shifts implied volatility?</em></p>
+
+            <h3>Delta (Δ): Directional Speed</h3>
+            <p>Delta measures the approximate rupee change in the option's premium for a 1-point move in the underlying Sensex index (holding time and volatility constant). Call Deltas range from 0 to +1.00; Put Deltas range from 0 to −1.00. An ATM option typically sits near ±0.50.</p>
+            <p><strong>Worked Example:</strong> You buy 2 lots (40 units) of the 80,000 CE at ₹300 when Delta is +0.52. Sensex rallies 120 points quickly to 80,120. Ignoring Gamma for a moment, the linear Delta gain is 120 × 0.52 = +₹62.40 per unit. Your new premium is roughly ₹362.40, and your P&amp;L across 2 lots is +₹62.40 × 40 = <strong>+₹2,496</strong>. If instead you bought a far OTM 81,200 CE with Delta +0.10, that exact same 120-point rally delivers only 120 × 0.10 = ₹12 per unit (+₹480 for 2 lots). Right direction, fraction of the payoff.</p>
+
+            <h3>Theta (Θ): Daily Time Decay</h3>
+            <p>Theta estimates how many points of value an option loses each calendar day purely from the passage of time, assuming spot and volatility stay frozen. For buyers, Theta is always negative—it is the rent you pay for holding convexity without owning the underlying basket.</p>
+            <p><strong>Worked Example:</strong> You buy 1 lot (20 units) of 80,000 CE at ₹280 with Theta = −₹26.50 per day, expecting a breakout "sometime tomorrow." Instead, Sensex opens flat and drifts sideways for two full days. Two days of Theta erosion shave roughly ₹53 off the contract (more as expiry approaches because Theta curves steeper), dropping the premium to around ₹227. Your position loses ₹53 × 20 = <strong>−₹1,060</strong> even though your index support level never broke.</p>
+
+            <h3>Gamma (Γ): Acceleration of Delta</h3>
+            <p>Gamma tells you how much Delta itself increases (for long Calls) or becomes more negative (for long Puts) for every 1-point move in Sensex. Gamma is tiny far away from ATM and spikes dramatically near ATM during the final 24 hours before expiry.</p>
+            <p><strong>Worked Example (Delta + Gamma Combined):</strong> Suppose 80,000 CE has Delta +0.50 and Gamma +0.0012 per point. Sensex surges 200 points in one impulse candle. Your Delta does not stay at 0.50—it climbs by 200 × 0.0012 = +0.24, reaching +0.74! Using the standard second-order Taylor estimate, your premium gain is:</p>
+            <p style="font-family:var(--font-mono); background:var(--bg-accent-light); padding:0.9rem 1.1rem; border-radius:10px; border:1px solid var(--border-subtle);"><strong>ΔPremium ≈ (Delta × ΔS) + (0.5 × Gamma × ΔS²)</strong><br>= (0.50 × 200) + (0.5 × 0.0012 × 40,000) = 100 + 24 = <strong>+₹124 per unit (+₹2,480 per lot)</strong></p>
+            <p>On the flip side, if Sensex drops 200 points instead, Delta shrinks from +0.50 down to +0.26 along the way, cushioning your loss to (−100 + 24) = <strong>−₹76 per unit (−₹1,520 per lot)</strong>. That asymmetry—gains accelerate while losses decelerate—is the true mathematical magic of Gamma when you are long, and the exact reason option sellers blow up when caught short Gamma during a surprise spike.</p>
+
+            <h3>Vega (ν): Volatility Sensitivity</h3>
+            <p>Vega measures how many rupees an option's premium shifts when Implied Volatility (IV) moves by 1 full percentage point (for example, from 14% to 15%). Both Calls and Puts carry positive Vega for buyers.</p>
+            <p><strong>Worked Example:</strong> Ahead of a major monetary policy announcement, IV on the 80,000 CE jumps to 18%, and Vega reads +₹14.20. You buy 1 lot at ₹360 right before the headline drops. The index actually rises 60 points (Delta 0.50 gives you +₹30), yet once the news is out, uncertainty collapses and IV drops 4 percentage points back to 14% ("IV crush"). Vega costs you −4 × ₹14.20 = −₹56.80. Net effect: +₹30 − ₹56.80 = <strong>−₹26.80 per unit (−₹536 per lot)</strong>. You predicted the exact direction after the announcement and still walked away red because you overpaid for inflated volatility.</p>
+
+            <h2 id="moneyness-comparison">5. ITM vs ATM vs OTM: Picking the Right Strike</h2>
+            <p>One of the quickest upgrades you can make inside BB Sensex is stopping yourself from choosing strikes based on "what I can afford." Compare how three different Call strikes respond when Sensex sits at 80,000 with 3 days to expiry and rallies 150 points immediately (ignoring minor IV shifts):</p>
+
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Strike Type</th>
+                    <th>Example Contract</th>
+                    <th>Entry Premium (1 Lot Cost)</th>
+                    <th>Delta (Δ)</th>
+                    <th>Daily Theta (Θ)</th>
+                    <th>Approx. Gain on +150 pt Move</th>
+                    <th>Best Tactical Use</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Deep ITM</strong></td>
+                    <td>79,500 CE</td>
+                    <td>₹640 (₹12,800)</td>
+                    <td>+0.78</td>
+                    <td>−₹18</td>
+                    <td>+₹117/unit (+₹2,340)</td>
+                    <td>Slower intraday grinds, stock-like tracking, low decay drag</td>
+                  </tr>
+                  <tr>
+                    <td><strong>ATM</strong></td>
+                    <td>80,000 CE</td>
+                    <td>₹310 (₹6,200)</td>
+                    <td>+0.51</td>
+                    <td>−₹28</td>
+                    <td>+₹76.50/unit (+₹1,530)</td>
+                    <td>Balanced momentum breakouts, highest liquidity &amp; tightest spreads</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Slightly OTM</strong></td>
+                    <td>80,300 CE</td>
+                    <td>₹165 (₹3,300)</td>
+                    <td>+0.33</td>
+                    <td>−₹24</td>
+                    <td>+₹49.50/unit (+₹990)</td>
+                    <td>Strong trend-day confirmation with defined smaller rupee outlay</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Far OTM</strong></td>
+                    <td>81,000 CE</td>
+                    <td>₹28 (₹560)</td>
+                    <td>+0.08</td>
+                    <td>−₹9</td>
+                    <td>+₹12/unit (+₹240)</td>
+                    <td>Rare tail-risk hedges only; high percentage decay loss if flat</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p>Look carefully at the far OTM column. Yes, ₹560 looks inviting compared to ₹6,200. Yet if Sensex moves sideways for just one day, ₹9 of Theta wipes out <strong>32% of that contract's entire value</strong> in twenty-four hours. Meanwhile, the ITM 79,500 CE loses only ₹18 out of ₹640—just 2.8%. Cheap premiums are mathematically expensive per unit of Delta delivered.</p>
+
+            <h2 id="auto-sl-tp-trailing">6. Auto SL/TP &amp; Trailing Stop Mechanics</h2>
+            <p>Human willpower breaks down fastest during the twenty seconds after a sharp red candle hits your screen. That is when "let me wait two more minutes to see if it bounces" turns a controlled −₹700 stop-out into a −₹3,400 crater. BB Sensex includes built-in <strong>Auto Stop-Loss (SL)</strong>, <strong>Target Price (TP)</strong>, and <strong>trailing stop</strong> controls specifically so you can practice defining exits at the exact moment you enter—when your pulse is calm.</p>
+
+            <h3>Setting Structural SL/TP (Not Arbitrary Round Numbers)</h3>
+            <p>Avoid placing blind fixed ₹10 stop-losses when the ATM option routinely swings ₹18 inside a normal one-minute breath. Instead, map your index invalidation level first, then translate it into option premium using Delta:</p>
+            <ol>
+              <li>Suppose Sensex breaks above morning resistance at 80,000. Your technical invalidation level sits at 79,920 (80 points below entry).</li>
+              <li>Your target sits at the prior day's high of 80,180 (180 points above entry).</li>
+              <li>You select the 80,000 CE at ₹300 with Delta +0.50.</li>
+              <li>Estimated Stop-Loss move = 80 points × 0.50 = ₹40 below entry → <strong>Auto SL at ₹260</strong> (risk: ₹800 per lot).</li>
+              <li>Estimated Target move = 180 points × 0.50 = ₹90 above entry → <strong>Auto TP at ₹390</strong> (reward: ₹1,800 per lot, a crisp 1:2.25 risk-to-reward ratio).</li>
+            </ol>
+
+            <h3>Step-Trailing Stop Protocol for Runners</h3>
+            <p>Trailing stops shine on genuine trend days where an exit at 1:2 cuts off a 1:5 move. Here is a mechanical step-trail model to practice inside BB Sensex without getting shaken out prematurely:</p>
+            <ul>
+              <li><strong>Phase 1 (Entry to +0.8R):</strong> Keep the original Auto SL untouched at ₹260. Give the breakout room to retest without meddling.</li>
+              <li><strong>Phase 2 (At +1.0R, premium hits ₹340):</strong> Move SL up to breakeven (₹302 to cover notional slippage/friction habit). The worst case is now a flat trade.</li>
+              <li><strong>Phase 3 (At +2.0R, premium hits ₹380):</strong> Trail SL behind the prior 5-minute swing low on the index (or lock ₹340, securing +1R).</li>
+              <li><strong>Phase 4 (Climax / Exhaustion Candle):</strong> When the option prints a sudden wide-range spike accompanied by a steep jump in IV near your target zone, consider booking half (if holding 2+ lots) and leaving a tighter ₹25 trailing stop on the remainder.</li>
+            </ul>
+
+            <h2 id="expiry-day-decay">7. Expiry-Day Theta Decay Hour by Hour</h2>
+            <p>If you only study options on Mondays, you are watching slow motion. Expiry day compresses a week's worth of Theta and Gamma drama into six hours and fifteen minutes. Here is how the time-decay profile of a typical ATM Sensex straddle behaves if the index stays anchored near 80,000 throughout an expiry session (illustrative numbers showing decay shape):</p>
+
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Session Window (IST)</th>
+                    <th>Typical ATM CE Price</th>
+                    <th>Typical ATM PE Price</th>
+                    <th>ATM Straddle Total</th>
+                    <th>Market Character &amp; Key Risk</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>09:15 – 10:00</td>
+                    <td>₹210</td>
+                    <td>₹205</td>
+                    <td>₹415</td>
+                    <td>Opening IV spike &amp; gap digestion; widest swings, easy to get stopped out both ways</td>
+                  </tr>
+                  <tr>
+                    <td>10:00 – 11:30</td>
+                    <td>₹178</td>
+                    <td>₹172</td>
+                    <td>₹350</td>
+                    <td>First directional trend or range establishment; morning rush IV cools off</td>
+                  </tr>
+                  <tr>
+                    <td>11:30 – 13:30</td>
+                    <td>₹135</td>
+                    <td>₹132</td>
+                    <td>₹267</td>
+                    <td>Midday chop zone; relentless Theta bleed punishes impatient option buyers</td>
+                  </tr>
+                  <tr>
+                    <td>13:30 – 14:45</td>
+                    <td>₹88</td>
+                    <td>₹85</td>
+                    <td>₹173</td>
+                    <td>Gamma ramps up sharply; 100-pt index moves trigger 60%–100% swings on ATM contracts</td>
+                  </tr>
+                  <tr>
+                    <td>14:45 – 15:25</td>
+                    <td>₹36</td>
+                    <td>₹34</td>
+                    <td>₹70</td>
+                    <td>Binary pin-risk &amp; hero-zero lottery territory; ITM contracts converge straight to intrinsic value</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p>Look at that 11:30 to 13:30 window. Eighty-three points of combined straddle value disappeared in two hours while the index went nowhere. Practicing inside BB Sensex during lunchtime teaches you one of the highest-ROI habits in derivatives trading: <strong>sitting on your hands when there is no structure, volatility expansion, or clear breakout level</strong>.</p>
+
+            <h2 id="trader-scenarios">8. Three Realistic Sensex Trade Walkthroughs</h2>
+
+            <h3>Scenario A: Clean Momentum Breakout (Disciplined Execution)</h3>
+            <p><strong>Context:</strong> Tuesday morning, 2 days before expiry. Sensex opened at 79,850, formed a tight 140-point opening range (79,780 to 79,920) during the first 45 minutes, and tested 79,920 twice with higher lows. At 10:12 AM, heavy banking constituents push spot firmly above 79,940.</p>
+            <p><strong>Plan inside BB Sensex:</strong> Trader checks the 45-strike chain, ignores the tempting ₹35 far-OTM 80,900 CE, and picks <strong>2 lots (40 qty) of ATM 79,900 CE at ₹312</strong> (Delta +0.52). Total premium deployed: ₹12,480. Invalidating level: 79,850 (90 index points below spot ≈ ₹47 option move). Auto SL placed at <strong>₹265</strong> (max risk = ₹47 × 40 = ₹1,880). Auto TP placed at <strong>₹410</strong> (target reward = ₹98 × 40 = ₹3,920, ratio 1:2.09).</p>
+            <p><strong>Outcome:</strong> By 10:55 AM, Sensex prints 80,145. Delta expanded from +0.52 to +0.63 via Gamma, lifting 79,900 CE straight through ₹410. Auto TP fills cleanly: <strong>+₹3,920 virtual profit</strong>. No manual overriding, no moving the goalpost, no revenge clicking afterwards.</p>
+
+            <h3>Scenario B: The Sideways Theta Bleed Lesson</h3>
+            <p><strong>Context:</strong> Expiry afternoon, 12:05 PM. Spot drifts inside 80,020–80,090. A bored learner opens BB Sensex, sees 80,100 CE flickering at ₹108, and buys 4 lots (80 qty) "just in case it pops." No Auto SL is set because ₹108 feels "pretty low already."</p>
+            <p><strong>What unfolds:</strong> Over the next 75 minutes, Sensex climbs slightly from 80,040 to 80,075—technically +35 points in the buyer's favor! Yet at 1:20 PM, the 80,100 CE trades at <strong>₹64</strong>. Theta decay erased far more than Delta added. Panicked, the learner sells at ₹62, absorbing a −₹46 × 80 = <strong>−₹3,680 virtual loss</strong> despite being right by 35 points on direction. Logging this inside a journal immediately exposes why time-window selection beats raw directional guessing.</p>
+
+            <h3>Scenario C: Surviving an IV Crush Event</h3>
+            <p><strong>Context:</strong> Major macro headline scheduled for 10:00 AM. Implied volatility spikes sharply, inflating the ATM 80,000 CE to ₹445 and PE to ₹425 (₹870 straddle). A beginner buys 1 lot of 80,000 PE at ₹425 expecting a 200-point drop.</p>
+            <p><strong>What unfolds:</strong> The headline lands inline with expectations. Sensex drops 110 points to 79,890, yet IV collapses from 19% down to 13%. Vega strips roughly ₹80 out of the Put while Delta contributes +₹55. The Put falls from ₹425 to ₹400 (−₹500 per lot). This single simulated loss prevents the learner from blindly buying inflated pre-event options with real capital down the road.</p>
+
+            <h2 id="ad-coins-mystery-boxes">9. Using Virtual Ad Coins &amp; Mystery Boxes Wisely</h2>
+            <p>BB Sensex includes gamified training loops—<strong>virtual Ad Coins</strong> and <strong>mystery boxes</strong>—to keep learners returning consistently without turning practice into a paid subscription barrier. Ad Coins let you top up virtual practice capital or keep practicing after blowing up an experimental strategy during testing, while mystery boxes celebrate consistency milestones along the leaderboard.</p>
+
+            <p>Treat these mechanics thoughtfully so they sharpen discipline rather than encouraging recklessness:</p>
+            <ul>
+              <li><strong>Never use refills as a license to skip stop-losses.</strong> If you blow through a virtual capital pool by averaging down on losing OTM Calls, pause before claiming Ad Coins and write down the exact rule you violated first.</li>
+              <li><strong>Separate your "Core Journal" from "Sandbox Experiments."</strong> If you want to test an extreme expiry-day Gamma breakout just to watch how the option chain reacts, tag that trade clearly in your notebook so it does not pollute your core win-rate and expectancy stats.</li>
+              <li><strong>Remember zero cash value:</strong> Virtual balances, mystery box unlocks, Ad Coins, and leaderboard ranks exist solely inside the app for educational motivation and friendly competition. They hold zero monetary redemption value.</li>
+            </ul>
+
+            <h2 id="daily-routine">10. Repeatable Paper-Trading Session Routine</h2>
+            <p>Run this compact 4-step routine inside BB Sensex so screen time builds real pattern recognition:</p>
+            <ol>
+              <li><strong>Pre-Market (10 min before 09:15 IST):</strong> Mark yesterday's High, Low, Close, and overnight gap zones. Note whether today is expiry day. Write down your max daily virtual loss (e.g., 3%) and max trade count (3 setups max).</li>
+              <li><strong>Opening Watch (09:15 – 09:30 IST):</strong> Observe the 45-strike chain without clicking Buy. Sum the ATM straddle to gauge the day's implied range.</li>
+              <li><strong>Execution Windows (09:30 – 11:30 &amp; 13:30 – 15:00 IST):</strong> Take only planned setups. Attach Auto SL and Auto TP immediately; never widen an SL after entry.</li>
+              <li><strong>Debrief (5 min after close):</strong> Log Strike, Lots, Delta, SL/TP ratio, Rule Followed (Yes/No), and one adjustment for tomorrow.</li>
+            </ol>
+
+            <h2 id="mistakes-troubleshooting">11. Common Mistakes &amp; Troubleshooting</h2>
+            <ul>
+              <li><strong>"Sensex moved my way, why is P&amp;L negative?"</strong> → Check Theta decay, Vega/IV crush after news, or low Delta on a far OTM strike.</li>
+              <li><strong>"SL triggered immediately on minor noise."</strong> → Either the stop sat inside normal bid–ask noise or high expiry Gamma amplified a 30-pt blip.</li>
+              <li><strong>"Averaging down wiped my virtual balance."</strong> → Adding to decaying red options multiplies Delta and Theta risk. Enforce one entry, one hard SL.</li>
+              <li><strong>Privacy &amp; account control:</strong> Review the <a href="../bb-sensex-privacy-policy.html">BB Sensex Privacy Policy</a> or permanently remove your profile via <a href="../bb-sensex-delete-account.html">BB Sensex Account Deletion</a>.</li>
+            </ul>
+
+            <h2 id="pre-trade-checklist">12. Pre-Trade Checklist &amp; FAQs</h2>
+            <ul>
+              <li>☐ Checked ATM straddle range and chosen strike moneyness deliberately (not because it looks cheap).</li>
+              <li>☐ Lot sizing obeys risk rule (Lots × 20 × SL points ≤ 1%–2% of balance).</li>
+              <li>☐ Index invalidation, Auto SL, and Auto TP set <em>before</em> tapping Buy.</li>
+              <li>☐ Avoiding random lunchtime chop and post-stop revenge entries.</li>
+            </ul>
+
+            <h3>Frequently Asked Questions</h3>
+            <p><strong>Does BB Sensex use real money?</strong><br>No. BB Sensex (<code>com.sensex.papertrading</code>) is 100% virtual—zero deposits, live brokerage orders, or cash withdrawals.</p>
+            <p><strong>Why display 45 strikes?</strong><br>ATM plus 22 strikes up and 22 down shows deep ITM contracts alongside far OTM wings so you read full positioning without blind spots.</p>
+            <p><strong>How do I compute rupee risk per trade?</strong><br>(Entry − SL premium) × 20 × Lots. Example: (₹300 − ₹265) × 20 × 2 lots = ₹1,400 max planned loss.</p>
+            <p><strong>Where can I install BB Sensex?</strong><br>Get it on <a href="https://play.google.com/store/apps/details?id=com.sensex.papertrading" target="_blank" rel="noopener noreferrer">Google Play</a> or visit the <a href="../bb-sensex.html">BB Sensex overview page</a>.</p>
+          </article>
+
+          <aside class="article-sidebar">
+            <div class="sidebar-card" style="text-align:center;">
+              <img src="../assets/bb-sensex-logo.webp" alt="BB Sensex App Logo" width="96" height="96" style="border-radius:22px; margin-bottom:0.85rem; box-shadow:0 10px 24px rgba(0,0,0,0.22);">
+              <h4>BB Sensex : Paper Trading</h4>
+              <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:1rem;">45-strike live Sensex option chain, real-time Greeks, Auto SL/TP, Ad Coins &amp; mystery boxes. 100% virtual.</p>
+              <a href="https://play.google.com/store/apps/details?id=com.sensex.papertrading" target="_blank" rel="noopener noreferrer" class="btn-playstore" style="width:100%; justify-content:center; margin-bottom:0.6rem;">
+                <i class="fab fa-google-play"></i>
+                <div class="btn-playstore-text"><span class="small">GET IT ON</span><span class="big">Google Play</span></div>
+              </a>
+              <a href="../bb-sensex.html" class="btn-secondary-glass" style="width:100%; justify-content:center; margin-bottom:0.5rem;">App Overview →</a>
+              <div style="display:flex; justify-content:center; gap:0.85rem; font-size:0.78rem; margin-top:0.5rem;">
+                <a href="../bb-sensex-privacy-policy.html">Privacy Policy</a>
+                <a href="../bb-sensex-delete-account.html" style="color:#DC2626;">Delete Account</a>
+              </div>
+            </div>
+
+            <div class="sidebar-card">
+              <h4>Quick Formula Sheet</h4>
+              <p style="font-size:0.83rem; color:var(--text-muted); margin-bottom:0.55rem;"><strong>Lot Size:</strong> 20 units / lot</p>
+              <p style="font-size:0.83rem; color:var(--text-muted); margin-bottom:0.55rem;"><strong>P&amp;L:</strong> (Exit − Entry) × 20 × Lots</p>
+              <p style="font-size:0.83rem; color:var(--text-muted); margin-bottom:0.55rem;"><strong>Straddle:</strong> ATM CE + ATM PE</p>
+              <p style="font-size:0.83rem; color:var(--text-muted); margin-bottom:0;"><strong>Risk Rule:</strong> ≤ 1%–2% per setup</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-brand">
+          <div style="display:flex; align-items:center; gap:0.7rem;">
+            <div class="brand-icon-box" style="width:36px; height:36px; font-size:1.05rem;">AR</div>
+            <h3>AVIRAAJ DIGITECH</h3>
+          </div>
+          <p>D-U-N-S® registered software studio crafting FinTech simulators, exam prep banks, privacy-first utilities, and offline Android games.</p>
+          <div class="footer-badge"><i class="fas fa-globe" style="color:#60A5FA;"></i> D-U-N-S® Registered Organization</div>
+          <div class="footer-socials">
+            <a href="https://wa.me/918410625142" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="mailto:official@aviraajdigitech.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <a href="../blog.html" aria-label="Blog"><i class="fas fa-book-open"></i></a>
+            <a href="../llms.txt" aria-label="AI Directory"><i class="fas fa-robot"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>FinTech &amp; Trading</h4>
+          <ul class="footer-links">
+            <li class="footer-link"><a href="../bb-sensex.html">BB Sensex Paper Trading</a></li>
+            <li class="footer-link"><a href="../paper-trading.html">BullBear Market</a></li>
+            <li class="footer-link"><a href="../crypto-simulator.html">BearBull Crypto Simulator</a></li>
+            <li class="footer-link"><a href="../projects.html#wealth-planner">Wealth Planner Pro</a></li>
+            <li class="footer-link"><a href="../projects.html#paisabook">PaisaBook (Upcoming)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Exam Prep &amp; Tools</h4>
+          <ul class="footer-links">
+            <li class="footer-link"><a href="../ssc-previous-year-paper-download.html">SSC Master PYQ Papers</a></li>
+            <li class="footer-link"><a href="../railway-rrb-pyq-paper-download.html">Railway Master PYQ</a></li>
+            <li class="footer-link"><a href="../us-dmv-cdl-civics-practice-test-2027.html">USPass DMV &amp; Civics 2027</a></li>
+            <li class="footer-link"><a href="../aviraaj-qr.html">Aviraaj QR Studio</a></li>
+            <li class="footer-link"><a href="../projects.html#astrodraw">AstroDraw AI</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Games &amp; Guides</h4>
+          <ul class="footer-links">
+            <li class="footer-link"><a href="../games.html#ant-warriors">Ant Warriors RTS</a></li>
+            <li class="footer-link"><a href="../games.html#logic-maze">Logic Maze 3-in-1</a></li>
+            <li class="footer-link"><a href="../games.html#missiles-blast">Missiles Blast Jets</a></li>
+            <li class="footer-link"><a href="../projects.html#gta-guide">GTA 6 Map &amp; Guide</a></li>
+            <li class="footer-link"><a href="../blog.html">All Blog Guides (19)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company &amp; Legal</h4>
+          <ul class="footer-links">
+            <li class="footer-link"><a href="../about.html">About Studio</a></li>
+            <li class="footer-link"><a href="../services.html">Engineering Services</a></li>
+            <li class="footer-link"><a href="../privacy.html">Privacy Policy (All Apps)</a></li>
+            <li class="footer-link"><a href="../bb-sensex-privacy-policy.html">BB Sensex Policy</a></li>
+            <li class="footer-link"><a href="../bb-sensex-delete-account.html" style="color:#F87171;">BB Sensex Delete Account</a></li>
+            <li class="footer-link"><a href="../terms.html">Terms of Service</a></li>
+            <li class="footer-link"><a href="../contact.html">Support Desk</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2027 Aviraaj Digitech. All rights reserved. D-U-N-S® Registered Organization.</div>
+        <div class="footer-legal-links">
+          <a href="../privacy.html">Privacy</a>
+          <a href="../terms.html">Terms</a>
+          <a href="../sitemap.xml">Sitemap</a>
+          <a href="../llms.txt">AI Index</a>
+          <a href="mailto:official@aviraajdigitech.com">official@aviraajdigitech.com</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

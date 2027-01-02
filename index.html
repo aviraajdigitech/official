@@ -91,18 +91,28 @@
           </div>
         </a>
 
-        <ul class="nav-menu" id="navMenu">
-          <li><a href="index.html" class="nav-link active">Home</a></li>
-          <li><a href="projects.html" class="nav-link">Apps</a></li>
-          <li><a href="blog.html" class="nav-link">Blog</a></li>
-          <li><a href="services.html" class="nav-link">Services</a></li>
-          <li><a href="about.html" class="nav-link">About</a></li>
-          <li><a href="contact.html" class="nav-cta-btn"><i class="fas fa-paper-plane"></i> Contact Us</a></li>
-        </ul>
+        <div class="nav-pill-shell" id="navPillShell">
+          <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" class="nav-link active"><i class="fas fa-house"></i> Home</a></li>
+            <li><a href="projects.html" class="nav-link"><i class="fas fa-grid-2"></i> Apps</a></li>
+            <li><a href="exam-prep-apps.html" class="nav-link"><i class="fas fa-graduation-cap"></i> Exams</a></li>
+            <li><a href="games.html" class="nav-link"><i class="fas fa-gamepad"></i> Games</a></li>
+            <li><a href="blog.html" class="nav-link"><i class="fas fa-book-open"></i> Blog</a></li>
+            <li><a href="services.html" class="nav-link"><i class="fas fa-layer-group"></i> Services</a></li>
+            <li><a href="about.html" class="nav-link"><i class="fas fa-compass"></i> About</a></li>
+          </ul>
+        </div>
 
-        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation" aria-expanded="false">
-          <i class="fas fa-bars"></i>
-        </button>
+        <div class="nav-right-controls">
+          <button type="button" class="drop-switch" role="switch" aria-checked="false" aria-label="Toggle studio dark mode" title="Light / Obsidian theme">
+            <span class="drop-switch-icons" aria-hidden="true"><i class="fas fa-sun"></i><i class="fas fa-moon"></i></span>
+            <span class="drop-knob"></span>
+          </button>
+          <a href="contact.html" class="nav-cta-btn"><i class="fas fa-paper-plane"></i> <span>Contact</span></a>
+          <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
       </div>
     </nav>
   </header>
@@ -275,6 +285,51 @@
           </p>
         </div>
 
+        <div style="margin-top:0.5rem; margin-bottom:2.75rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.65rem;">
+            <span style="font-family:var(--font-heading); font-size:0.86rem; font-weight:800; color:var(--text-dark); letter-spacing:0.04em; text-transform:uppercase;"><i class="fas fa-hand-pointer" style="color:var(--primary-gold-dark);"></i> Flick to Explore Featured Apps</span>
+            <span style="font-size:0.8rem; color:var(--text-subtle);">Drag or flick fast to jump multiple cards</span>
+          </div>
+          <div class="flick-carousel" data-flick-carousel>
+            <div class="flick-track">
+              <a href="aviraaj-qr.html" class="flick-slide" data-glass-tilt>
+                <div class="flick-slide-visual" style="background: radial-gradient(circle at center, #1E1B4B 0%, #090D16 100%);"><img src="assets/aviraaj-qr-icon.webp" alt="Aviraaj QR" width="132" height="132" loading="lazy" decoding="async"></div>
+                <div class="flick-slide-body"><span class="app-card-cat">New Release • Utility</span><h3>Aviraaj QR Studio</h3><p>7-in-1 UPI/Wi-Fi/vCard QR maker, 6 300-DPI visiting cards &amp; offline scanner.</p></div>
+              </a>
+              <a href="ssc-previous-year-paper-download.html" class="flick-slide" data-glass-tilt>
+                <div class="flick-slide-visual" style="background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 100%);"><img src="assets/ssc-master-icon.webp" alt="SSC Master" width="132" height="132" loading="lazy" decoding="async"></div>
+                <div class="flick-slide-body"><span class="app-card-cat">1.25L+ PYQs • Hindi/ENG</span><h3>SSC Master: Mock Test &amp; PYQ</h3><p>1,148 official shift papers across CGL, GD 2026, CHSL, MTS &amp; CPO.</p></div>
+              </a>
+              <a href="railway-rrb-pyq-paper-download.html" class="flick-slide" data-glass-tilt>
+                <div class="flick-slide-visual" style="background: linear-gradient(135deg, #7C2D12 0%, #EA580C 100%);"><img src="assets/railway-master-icon.webp" alt="Railway Master" width="132" height="132" loading="lazy" decoding="async"></div>
+                <div class="flick-slide-body"><span class="app-card-cat">1.02L+ PYQs • +1/-0.33 CBT</span><h3>Railway Master PYQ</h3><p>RRB NTPC, Group D, ALP, Technician, JE &amp; RPF in 3 language modes.</p></div>
+              </a>
+              <a href="bb-sensex.html" class="flick-slide" data-glass-tilt>
+                <div class="flick-slide-visual" style="background: radial-gradient(circle at center, #1E1B4B 0%, #090A1A 100%);"><img src="assets/bb-sensex-logo.webp" alt="BB Sensex" width="132" height="132" loading="lazy" decoding="async"></div>
+                <div class="flick-slide-body"><span class="app-card-cat">Options Simulator</span><h3>BB Sensex Paper Trading</h3><p>45-strike live option chain, Greeks, auto SL/TP &amp; virtual capital.</p></div>
+              </a>
+              <a href="us-dmv-cdl-civics-practice-test-2027.html" class="flick-slide" data-glass-tilt>
+                <div class="flick-slide-visual" style="background: linear-gradient(135deg, #0F172A 0%, #1D4ED8 100%);"><img src="assets/uspass-icon.webp" alt="USPass 2027" width="132" height="132" loading="lazy" decoding="async"></div>
+                <div class="flick-slide-body"><span class="app-card-cat">Global • U.S. Prep</span><h3>USPass: DMV, CDL &amp; Civics</h3><p>61 MUTCD road signs, CDL pre-trip timer &amp; Civics oral sim offline.</p></div>
+              </a>
+              <a href="games.html#ant-warriors" class="flick-slide" data-glass-tilt>
+                <div class="flick-slide-visual" style="background: linear-gradient(135deg, #3F2E14 0%, #B45309 100%);"><img src="assets/ant-warriors-icon.webp" alt="Ant Warriors" width="132" height="132" loading="lazy" decoding="async"></div>
+                <div class="flick-slide-body"><span class="app-card-cat">RTS Strategy Game</span><h3>Ant Warriors: Battle Strategy</h3><p>Colony Push, Survival &amp; private 1v1 / 2P Co-Op room matches.</p></div>
+              </a>
+              <a href="games.html#logic-maze" class="flick-slide" data-glass-tilt>
+                <div class="flick-slide-visual" style="background: radial-gradient(circle at center, #14532D 0%, #052E16 100%);"><img src="assets/logic-maze-icon.webp" alt="Logic Maze" width="132" height="132" loading="lazy" decoding="async"></div>
+                <div class="flick-slide-body"><span class="app-card-cat">Offline 3-in-1</span><h3>Logic Maze: Brain Puzzle</h3><p>Arrow Snake, Gem Slide &amp; Neon Flow packed in one offline app.</p></div>
+              </a>
+            </div>
+            <div class="flick-controls">
+              <button type="button" class="flick-arrow" data-flick-prev aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+              <div class="flick-dots"></div>
+              <button type="button" class="flick-arrow" data-flick-next aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-bar-wrap">
         <div class="filter-bar" data-filter-bar data-filter-target="#homeAppsGrid">
           <button type="button" class="filter-btn active" data-filter="all">All Projects (17)</button>
           <button type="button" class="filter-btn" data-filter="fintech">FinTech &amp; Trading (4)</button>
@@ -283,11 +338,12 @@
           <button type="button" class="filter-btn" data-filter="utilities">QR, AI &amp; Utilities (4)</button>
           <button type="button" class="filter-btn" data-filter="pipeline">Upcoming (3)</button>
         </div>
+        </div>
 
         <div class="apps-grid" id="homeAppsGrid">
 
           <!-- 1. BB Sensex -->
-          <article class="app-card" data-category="fintech">
+          <article class="app-card" data-glass-tilt data-category="fintech">
             <div class="app-card-visual" style="background: radial-gradient(circle at center, #1E1B4B 0%, #090A1A 100%);">
               <span class="app-card-status">Play Store</span>
               <img src="assets/bb-sensex-logo.webp" alt="BB Sensex Paper Trading App" width="560" height="560" loading="lazy" decoding="async">
@@ -306,7 +362,7 @@
           </article>
 
           <!-- 2. BullBear Market -->
-          <article class="app-card" data-category="fintech">
+          <article class="app-card" data-glass-tilt data-category="fintech">
             <div class="app-card-visual" style="background: #0F172A;">
               <span class="app-card-status">Live Web + App</span>
               <img src="assets/bullbear-showcase-1.webp" alt="BullBear Market Paper Trading App" width="480" height="720" loading="lazy" decoding="async">
@@ -324,7 +380,7 @@
           </article>
 
           <!-- 3. BearBull Crypto -->
-          <article class="app-card" data-category="fintech">
+          <article class="app-card" data-glass-tilt data-category="fintech">
             <div class="app-card-visual" style="background: radial-gradient(circle at center, #1E293B 0%, #090D16 100%);">
               <span class="app-card-status">Live Web + App</span>
               <img src="assets/bullbear-pro-game.webp" alt="BearBull Crypto Paper Trading Simulator" width="333" height="720" loading="lazy" decoding="async">
@@ -342,7 +398,7 @@
           </article>
 
           <!-- 4. Wealth Planner Pro -->
-          <article class="app-card" data-category="fintech">
+          <article class="app-card" data-glass-tilt data-category="fintech">
             <div class="app-card-visual" style="background: #F1F5F9;">
               <span class="app-card-status">Financial Utility</span>
               <img src="assets/wealth-planner-pro.webp" alt="SIP Calculator Wealth Planner Pro" width="640" height="640" loading="lazy" decoding="async">
@@ -360,7 +416,7 @@
           </article>
 
           <!-- 5. SSC Master -->
-          <article class="app-card" data-category="education">
+          <article class="app-card" data-glass-tilt data-category="education">
             <div class="app-card-visual" style="background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 100%);">
               <span class="app-card-status">1.25L+ PYQs</span>
               <img src="assets/ssc-master-icon.webp" alt="SSC Master Mock Test and PYQ App Icon" width="150" height="150" loading="lazy" decoding="async" style="border-radius:26px;">
@@ -378,7 +434,7 @@
           </article>
 
           <!-- 6. Railway Master PYQ -->
-          <article class="app-card" data-category="education">
+          <article class="app-card" data-glass-tilt data-category="education">
             <div class="app-card-visual" style="background: linear-gradient(135deg, #7C2D12 0%, #EA580C 100%);">
               <span class="app-card-status">1.02L+ PYQs</span>
               <img src="assets/railway-master-icon.webp" alt="Railway Master PYQ App Icon" width="150" height="150" loading="lazy" decoding="async" style="border-radius:26px;">
@@ -396,7 +452,7 @@
           </article>
 
           <!-- 7. USPass -->
-          <article class="app-card" data-category="education">
+          <article class="app-card" data-glass-tilt data-category="education">
             <div class="app-card-visual" style="background: linear-gradient(135deg, #0F172A 0%, #1D4ED8 100%);">
               <span class="app-card-status">U.S. Exam Prep</span>
               <img src="assets/uspass-icon.webp" alt="USPass DMV CDL Civics 2027 App Icon" width="150" height="150" loading="lazy" decoding="async" style="border-radius:26px;">
@@ -414,7 +470,7 @@
           </article>
 
           <!-- 8. Ant Warriors -->
-          <article class="app-card" data-category="games">
+          <article class="app-card" data-glass-tilt data-category="games">
             <div class="app-card-visual" style="background: linear-gradient(135deg, #3F2E14 0%, #B45309 100%);">
               <span class="app-card-status">RTS Game</span>
               <img src="assets/ant-warriors-icon.webp" alt="Ant Warriors Battle Strategy Icon" width="150" height="150" loading="lazy" decoding="async" style="border-radius:26px;">
@@ -432,7 +488,7 @@
           </article>
 
           <!-- 9. Logic Maze -->
-          <article class="app-card" data-category="games">
+          <article class="app-card" data-glass-tilt data-category="games">
             <div class="app-card-visual" style="background: radial-gradient(circle at center, #14532D 0%, #052E16 100%);">
               <span class="app-card-status">Offline Game</span>
               <img src="assets/logic-maze-icon.webp" alt="Logic Maze 3-in-1 Brain Puzzle Icon" width="150" height="150" loading="lazy" decoding="async" style="border-radius:26px;">
@@ -450,7 +506,7 @@
           </article>
 
           <!-- 10. Missiles Blast -->
-          <article class="app-card" data-category="games">
+          <article class="app-card" data-glass-tilt data-category="games">
             <div class="app-card-visual" style="background: linear-gradient(135deg, #1E1B4B 0%, #0EA5E9 100%);">
               <span class="app-card-status">Arcade Game</span>
               <img src="assets/missiles-blast-icon.webp" alt="Missiles Blast Fighter Jets Icon" width="150" height="150" loading="lazy" decoding="async" style="border-radius:26px;">
@@ -468,7 +524,7 @@
           </article>
 
           <!-- 11. Aviraaj QR (NEW!) -->
-          <article class="app-card" data-category="utilities">
+          <article class="app-card" data-glass-tilt data-category="utilities">
             <div class="app-card-visual" style="background: radial-gradient(circle at center, #1E1B4B 0%, #090D16 100%);">
               <span class="app-card-status">NEW • QR Studio</span>
               <img src="assets/aviraaj-qr-icon.webp" alt="Aviraaj QR App Icon" width="150" height="150" loading="lazy" decoding="async" style="border-radius:26px;">
@@ -486,7 +542,7 @@
           </article>
 
           <!-- 12. AstroDraw AI -->
-          <article class="app-card" data-category="utilities">
+          <article class="app-card" data-glass-tilt data-category="utilities">
             <div class="app-card-visual" style="background: linear-gradient(135deg, #3B0764 0%, #9333EA 100%);">
               <span class="app-card-status">AI &amp; Lifestyle</span>
               <img src="assets/astrodraw-icon.webp" alt="AstroDraw AI Tarot and Rashifal Icon" width="150" height="150" loading="lazy" decoding="async" style="border-radius:26px;">
@@ -504,7 +560,7 @@
           </article>
 
           <!-- 13. GTA 6 Map -->
-          <article class="app-card" data-category="utilities">
+          <article class="app-card" data-glass-tilt data-category="utilities">
             <div class="app-card-visual" style="background: linear-gradient(135deg, #4C1D95 0%, #EC4899 100%);">
               <span class="app-card-status">Companion Guide</span>
               <img src="assets/gta6-guide-icon.webp" alt="GTA 6 Map Codes and Guide Icon" width="150" height="150" loading="lazy" decoding="async" style="border-radius:26px;">
@@ -522,7 +578,7 @@
           </article>
 
           <!-- 14. JanMat Bharat -->
-          <article class="app-card" data-category="utilities">
+          <article class="app-card" data-glass-tilt data-category="utilities">
             <div class="app-card-visual" style="background: radial-gradient(circle at center, #1E3A8A 0%, #0A1128 100%);">
               <span class="app-card-status">Web + Mobile</span>
               <img src="assets/janmat-bharat-icon.webp" alt="JanMat Bharat App Icon" width="150" height="150" loading="lazy" decoding="async" style="border-radius:26px;">
@@ -540,7 +596,7 @@
           </article>
 
           <!-- 14. Digital Ledger (PaisaBook) -->
-          <article class="app-card" data-category="pipeline">
+          <article class="app-card" data-glass-tilt data-category="pipeline">
             <div class="app-card-visual" style="background: #0F172A;">
               <span class="app-card-status">In Development</span>
               <img src="assets/paisabook-logo.webp" alt="Digital Ledger PaisaBook" width="560" height="373" loading="lazy" decoding="async">
@@ -557,7 +613,7 @@
           </article>
 
           <!-- 15. Step Tracker App -->
-          <article class="app-card" data-category="pipeline">
+          <article class="app-card" data-glass-tilt data-category="pipeline">
             <div class="app-card-visual" style="background: linear-gradient(135deg, #065F46 0%, #10B981 100%);">
               <span class="app-card-status">Coming Soon</span>
               <div class="app-card-icon-badge"><i class="fas fa-person-walking"></i></div>
@@ -574,7 +630,7 @@
           </article>
 
           <!-- 16. Ludo Game & Arcade -->
-          <article class="app-card" data-category="pipeline">
+          <article class="app-card" data-glass-tilt data-category="pipeline">
             <div class="app-card-visual" style="background: linear-gradient(135deg, #991B1B 0%, #F59E0B 100%);">
               <span class="app-card-status">Coming Soon</span>
               <div class="app-card-icon-badge"><i class="fas fa-dice"></i></div>
@@ -610,45 +666,45 @@
         </div>
 
         <div class="blog-grid">
-          <a href="blog/best-paper-trading-app-india-2027.html" class="blog-card">
-            <div class="blog-card-thumb" style="background: linear-gradient(135deg, #0F172A 0%, #1E3A8A 100%);">
-              <i class="fas fa-chart-line"></i>
+          <a href="blog/ssc-master-cgl-gd-chsl-mts-cpo-guide.html" class="blog-card" data-glass-tilt data-glass-tilt>
+            <div class="blog-card-thumb" style="background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 100%);">
+              <img src="assets/ssc-master-icon.webp" alt="SSC Master Guide" width="92" height="92" loading="lazy" decoding="async">
             </div>
             <div class="blog-card-body">
-              <div class="blog-meta"><span>FinTech</span> • <span>2027 Guide</span> • <span>6 min read</span></div>
-              <h3>Best Paper Trading Apps in India (2027): Practice Nifty &amp; Sensex Risk-Free</h3>
-              <p>Compare virtual stock and options trading platforms to build discipline before risking real capital.</p>
-              <span class="blog-read-more">Read Article <i class="fas fa-arrow-right"></i></span>
+              <div class="blog-meta"><span>Exam Prep</span> • <span>Deep Pillar Guide</span></div>
+              <h3>SSC Master: Complete CGL, GD 2026, CHSL, MTS &amp; CPO Blueprint</h3>
+              <p>Exhaustive strategy covering 1,25,055+ PYQs, 1,148 shift papers, live Hindi/ENG switching &amp; CBT pacing.</p>
+              <span class="blog-read-more">Read Full Guide <i class="fas fa-arrow-right"></i></span>
             </div>
           </a>
 
-          <a href="blog/sensex-options-paper-trading-guide.html" class="blog-card">
-            <div class="blog-card-thumb" style="background: linear-gradient(135deg, #1E1B4B 0%, #B45309 100%);">
-              <i class="fas fa-layer-group"></i>
+          <a href="blog/bb-sensex-options-trading-handbook.html" class="blog-card" data-glass-tilt data-glass-tilt>
+            <div class="blog-card-thumb" style="background: radial-gradient(circle at center, #1E1B4B 0%, #090A1A 100%);">
+              <img src="assets/bb-sensex-logo.webp" alt="BB Sensex Handbook" width="92" height="92" loading="lazy" decoding="async">
             </div>
             <div class="blog-card-body">
-              <div class="blog-meta"><span>Options</span> • <span>BB Sensex</span> • <span>7 min read</span></div>
-              <h3>BSE Sensex Options Paper Trading Guide: Greeks, 45-Strike Chain &amp; SL/TP</h3>
-              <p>Master Delta, Theta, Gamma, Vega, ATM strikes, and stop-loss discipline inside BB Sensex.</p>
-              <span class="blog-read-more">Read Article <i class="fas fa-arrow-right"></i></span>
+              <div class="blog-meta"><span>Options</span> • <span>Deep Pillar Guide</span></div>
+              <h3>BB Sensex: Complete BSE Sensex 30 Options Paper Trading Handbook</h3>
+              <p>Master the 45-strike option chain, Greeks math with worked examples, theta decay &amp; SL/TP discipline.</p>
+              <span class="blog-read-more">Read Full Guide <i class="fas fa-arrow-right"></i></span>
             </div>
           </a>
 
-          <a href="blog/ssc-railway-exam-pyq-strategy-2027.html" class="blog-card">
-            <div class="blog-card-thumb" style="background: linear-gradient(135deg, #7C2D12 0%, #EA580C 100%);">
-              <i class="fas fa-graduation-cap"></i>
+          <a href="blog/aviraaj-qr-upi-business-card-scanner-guide.html" class="blog-card" data-glass-tilt data-glass-tilt>
+            <div class="blog-card-thumb" style="background: radial-gradient(circle at center, #1E1B4B 0%, #090D16 100%);">
+              <img src="assets/aviraaj-qr-icon.webp" alt="Aviraaj QR Guide" width="92" height="92" loading="lazy" decoding="async">
             </div>
             <div class="blog-card-body">
-              <div class="blog-meta"><span>Exam Prep</span> • <span>PYQ Strategy</span> • <span>5 min read</span></div>
-              <h3>SSC &amp; Railway Exam PYQ Strategy 2027: How Timed Mocks Boost Speed</h3>
-              <p>Smart daily revision routines using previous year questions in English &amp; Hindi with zero clutter.</p>
-              <span class="blog-read-more">Read Article <i class="fas fa-arrow-right"></i></span>
+              <div class="blog-meta"><span>Business Utility</span> • <span>Deep Pillar Guide</span></div>
+              <h3>Aviraaj QR: Complete UPI QR, 300-DPI Visiting Card &amp; Scanner Guide</h3>
+              <p>How to build print-ready business cards, safe UPI QRs, Wi-Fi/vCard codes &amp; scan offline with FLAG_SECURE.</p>
+              <span class="blog-read-more">Read Full Guide <i class="fas fa-arrow-right"></i></span>
             </div>
           </a>
         </div>
 
         <div style="text-align:center; margin-top:2.25rem;">
-          <a href="blog.html" class="btn-secondary-glass" style="padding:0.8rem 1.75rem;">Browse All Articles <i class="fas fa-arrow-right"></i></a>
+          <a href="blog.html" class="btn-secondary-glass" style="padding:0.8rem 1.75rem;">Browse All 19 Guides (50,000+ Words) <i class="fas fa-arrow-right"></i></a>
         </div>
       </div>
     </section>
@@ -715,50 +771,63 @@
     <div class="container">
       <div class="footer-top-grid">
         <div class="footer-brand">
-          <div style="display:flex; align-items:center; gap:0.75rem; margin-bottom:1rem;">
-            <div class="brand-icon-box" style="width:36px; height:36px; font-size:1.1rem;">AR</div>
-            <h3 style="margin:0; font-size:1.25rem;">AVIRAAJ DIGITECH</h3>
+          <div style="display:flex; align-items:center; gap:0.7rem;">
+            <div class="brand-icon-box" style="width:36px; height:36px; font-size:1.05rem;">AR</div>
+            <h3>AVIRAAJ DIGITECH</h3>
           </div>
-          <p>Building next-generation FinTech simulators, exam prep platforms, mobile games, and AI utilities on Google Play &amp; web.</p>
-          <div style="display:inline-flex; align-items:center; gap:0.5rem; background:rgba(255,255,255,0.06); padding:0.4rem 0.85rem; border-radius:20px; font-size:0.75rem; border:1px solid rgba(255,255,255,0.12); color:#E2E8F0;">
-            <i class="fas fa-globe" style="color:#38BDF8;"></i> D-U-N-S® Registered Organization
+          <p>D-U-N-S® registered software studio crafting FinTech simulators, exam prep banks, privacy-first utilities, and offline Android games.</p>
+          <div class="footer-badge"><i class="fas fa-globe" style="color:#60A5FA;"></i> D-U-N-S® Registered Organization</div>
+          <div class="footer-socials">
+            <a href="https://wa.me/918410625142" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="mailto:official@aviraajdigitech.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <a href="blog.html" aria-label="Blog"><i class="fas fa-book-open"></i></a>
+            <a href="llms.txt" aria-label="AI Directory"><i class="fas fa-robot"></i></a>
           </div>
         </div>
 
         <div class="footer-col">
-          <h4>Explore</h4>
+          <h4>FinTech &amp; Trading</h4>
           <ul class="footer-links">
-            <li class="footer-link"><a href="index.html">Home</a></li>
-            <li class="footer-link"><a href="projects.html">All Apps &amp; Projects</a></li>
-            <li class="footer-link"><a href="exam-prep-apps.html">Exam Prep Apps</a></li>
-            <li class="footer-link"><a href="games.html">Mobile Games</a></li>
-            <li class="footer-link"><a href="blog.html">Blog &amp; Guides</a></li>
-            <li class="footer-link"><a href="services.html">Services</a></li>
+            <li class="footer-link"><a href="bb-sensex.html">BB Sensex Paper Trading</a></li>
+            <li class="footer-link"><a href="paper-trading.html">BullBear Market</a></li>
+            <li class="footer-link"><a href="crypto-simulator.html">BearBull Crypto Simulator</a></li>
+            <li class="footer-link"><a href="projects.html#wealth-planner">Wealth Planner Pro</a></li>
+            <li class="footer-link"><a href="projects.html#paisabook">PaisaBook (Upcoming)</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4>Flagship Apps</h4>
+          <h4>Exam Prep &amp; Tools</h4>
           <ul class="footer-links">
-            <li class="footer-link"><a href="bb-sensex.html">BB Sensex Paper Trading</a></li>
-            <li class="footer-link"><a href="aviraaj-qr.html">Aviraaj QR (Maker &amp; Scanner)</a></li>
             <li class="footer-link"><a href="ssc-previous-year-paper-download.html">SSC Master PYQ Papers</a></li>
             <li class="footer-link"><a href="railway-rrb-pyq-paper-download.html">Railway Master PYQ</a></li>
             <li class="footer-link"><a href="us-dmv-cdl-civics-practice-test-2027.html">USPass DMV &amp; Civics 2027</a></li>
-            <li class="footer-link"><a href="paper-trading.html">BullBear Market</a></li>
-            <li class="footer-link"><a href="crypto-simulator.html">BearBull Crypto Simulator</a></li>
+            <li class="footer-link"><a href="aviraaj-qr.html">Aviraaj QR Studio</a></li>
+            <li class="footer-link"><a href="projects.html#astrodraw">AstroDraw AI</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4>Compliance &amp; Legal</h4>
+          <h4>Games &amp; Guides</h4>
           <ul class="footer-links">
+            <li class="footer-link"><a href="games.html#ant-warriors">Ant Warriors RTS</a></li>
+            <li class="footer-link"><a href="games.html#logic-maze">Logic Maze 3-in-1</a></li>
+            <li class="footer-link"><a href="games.html#missiles-blast">Missiles Blast Jets</a></li>
+            <li class="footer-link"><a href="projects.html#gta-guide">GTA 6 Map &amp; Guide</a></li>
+            <li class="footer-link"><a href="blog.html">All Blog Guides (19)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company &amp; Legal</h4>
+          <ul class="footer-links">
+            <li class="footer-link"><a href="about.html">About Studio</a></li>
+            <li class="footer-link"><a href="services.html">Engineering Services</a></li>
             <li class="footer-link"><a href="privacy.html">Privacy Policy (All Apps)</a></li>
-            <li class="footer-link"><a href="bb-sensex-privacy-policy.html">BB Sensex Privacy Policy</a></li>
+            <li class="footer-link"><a href="bb-sensex-privacy-policy.html">BB Sensex Policy</a></li>
             <li class="footer-link"><a href="bb-sensex-delete-account.html" style="color:#F87171;">BB Sensex Delete Account</a></li>
             <li class="footer-link"><a href="terms.html">Terms of Service</a></li>
-            <li class="footer-link"><a href="mailto:official@aviraajdigitech.com"><i class="fas fa-envelope"></i> official@aviraajdigitech.com</a></li>
-            <li class="footer-link"><a href="https://wa.me/918410625142" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> WhatsApp Support</a></li>
+            <li class="footer-link"><a href="contact.html">Support Desk</a></li>
           </ul>
         </div>
       </div>
@@ -766,11 +835,11 @@
       <div class="footer-bottom">
         <div>© 2027 Aviraaj Digitech. All rights reserved. D-U-N-S® Registered Organization.</div>
         <div class="footer-legal-links">
-          <a href="privacy.html">Privacy Policy</a>
-          <a href="bb-sensex-privacy-policy.html">BB Sensex Policy</a>
-          <a href="bb-sensex-delete-account.html">Delete Account</a>
+          <a href="privacy.html">Privacy</a>
           <a href="terms.html">Terms</a>
-          <a href="contact.html">Support</a>
+          <a href="sitemap.xml">Sitemap</a>
+          <a href="llms.txt">AI Index</a>
+          <a href="mailto:official@aviraajdigitech.com">official@aviraajdigitech.com</a>
         </div>
       </div>
     </div>

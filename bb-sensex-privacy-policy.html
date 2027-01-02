@@ -32,7 +32,7 @@
 
   <!-- Header Navigation -->
   <header>
-    <nav class="navbar scrolled" id="navbar" data-always-scrolled="true">
+    <nav class="navbar" id="navbar">
       <div class="nav-container">
         <a href="index.html" class="brand-logo">
           <div class="brand-icon-box">AR</div>
@@ -42,18 +42,28 @@
           </div>
         </a>
 
-        <ul class="nav-menu" id="navMenu">
-          <li><a href="index.html" class="nav-link">Home</a></li>
-          <li><a href="projects.html" class="nav-link">Apps</a></li>
-          <li><a href="blog.html" class="nav-link">Blog</a></li>
-          <li><a href="services.html" class="nav-link">Services</a></li>
-          <li><a href="about.html" class="nav-link">About</a></li>
-          <li><a href="contact.html" class="nav-cta-btn"><i class="fas fa-paper-plane"></i> Contact Us</a></li>
-        </ul>
+        <div class="nav-pill-shell" id="navPillShell">
+          <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" class="nav-link"><i class="fas fa-house"></i> Home</a></li>
+            <li><a href="projects.html" class="nav-link active"><i class="fas fa-grid-2"></i> Apps</a></li>
+            <li><a href="exam-prep-apps.html" class="nav-link"><i class="fas fa-graduation-cap"></i> Exams</a></li>
+            <li><a href="games.html" class="nav-link"><i class="fas fa-gamepad"></i> Games</a></li>
+            <li><a href="blog.html" class="nav-link"><i class="fas fa-book-open"></i> Blog</a></li>
+            <li><a href="services.html" class="nav-link"><i class="fas fa-layer-group"></i> Services</a></li>
+            <li><a href="about.html" class="nav-link"><i class="fas fa-compass"></i> About</a></li>
+          </ul>
+        </div>
 
-        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
-          <i class="fas fa-bars"></i>
-        </button>
+        <div class="nav-right-controls">
+          <button type="button" class="drop-switch" role="switch" aria-checked="false" aria-label="Toggle studio dark mode" title="Light / Obsidian theme">
+            <span class="drop-switch-icons" aria-hidden="true"><i class="fas fa-sun"></i><i class="fas fa-moon"></i></span>
+            <span class="drop-knob"></span>
+          </button>
+          <a href="contact.html" class="nav-cta-btn"><i class="fas fa-paper-plane"></i> <span>Contact</span></a>
+          <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
       </div>
     </nav>
   </header>
@@ -248,15 +258,77 @@
 
   <footer class="footer">
     <div class="container">
-      <div class="footer-bottom" style="padding-top:0; border-top:none;">
-        <div>&copy; 2027 Aviraaj Digitech. All rights reserved. D-U-N-S® Registered Organization.</div>
+      <div class="footer-top-grid">
+        <div class="footer-brand">
+          <div style="display:flex; align-items:center; gap:0.7rem;">
+            <div class="brand-icon-box" style="width:36px; height:36px; font-size:1.05rem;">AR</div>
+            <h3>AVIRAAJ DIGITECH</h3>
+          </div>
+          <p>D-U-N-S® registered software studio crafting FinTech simulators, exam prep banks, privacy-first utilities, and offline Android games.</p>
+          <div class="footer-badge"><i class="fas fa-globe" style="color:#60A5FA;"></i> D-U-N-S® Registered Organization</div>
+          <div class="footer-socials">
+            <a href="https://wa.me/918410625142" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="mailto:official@aviraajdigitech.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <a href="blog.html" aria-label="Blog"><i class="fas fa-book-open"></i></a>
+            <a href="llms.txt" aria-label="AI Directory"><i class="fas fa-robot"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>FinTech &amp; Trading</h4>
+          <ul class="footer-links">
+            <li class="footer-link"><a href="bb-sensex.html">BB Sensex Paper Trading</a></li>
+            <li class="footer-link"><a href="paper-trading.html">BullBear Market</a></li>
+            <li class="footer-link"><a href="crypto-simulator.html">BearBull Crypto Simulator</a></li>
+            <li class="footer-link"><a href="projects.html#wealth-planner">Wealth Planner Pro</a></li>
+            <li class="footer-link"><a href="projects.html#paisabook">PaisaBook (Upcoming)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Exam Prep &amp; Tools</h4>
+          <ul class="footer-links">
+            <li class="footer-link"><a href="ssc-previous-year-paper-download.html">SSC Master PYQ Papers</a></li>
+            <li class="footer-link"><a href="railway-rrb-pyq-paper-download.html">Railway Master PYQ</a></li>
+            <li class="footer-link"><a href="us-dmv-cdl-civics-practice-test-2027.html">USPass DMV &amp; Civics 2027</a></li>
+            <li class="footer-link"><a href="aviraaj-qr.html">Aviraaj QR Studio</a></li>
+            <li class="footer-link"><a href="projects.html#astrodraw">AstroDraw AI</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Games &amp; Guides</h4>
+          <ul class="footer-links">
+            <li class="footer-link"><a href="games.html#ant-warriors">Ant Warriors RTS</a></li>
+            <li class="footer-link"><a href="games.html#logic-maze">Logic Maze 3-in-1</a></li>
+            <li class="footer-link"><a href="games.html#missiles-blast">Missiles Blast Jets</a></li>
+            <li class="footer-link"><a href="projects.html#gta-guide">GTA 6 Map &amp; Guide</a></li>
+            <li class="footer-link"><a href="blog.html">All Blog Guides (19)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company &amp; Legal</h4>
+          <ul class="footer-links">
+            <li class="footer-link"><a href="about.html">About Studio</a></li>
+            <li class="footer-link"><a href="services.html">Engineering Services</a></li>
+            <li class="footer-link"><a href="privacy.html">Privacy Policy (All Apps)</a></li>
+            <li class="footer-link"><a href="bb-sensex-privacy-policy.html">BB Sensex Policy</a></li>
+            <li class="footer-link"><a href="bb-sensex-delete-account.html" style="color:#F87171;">BB Sensex Delete Account</a></li>
+            <li class="footer-link"><a href="terms.html">Terms of Service</a></li>
+            <li class="footer-link"><a href="contact.html">Support Desk</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2027 Aviraaj Digitech. All rights reserved. D-U-N-S® Registered Organization.</div>
         <div class="footer-legal-links">
-          <a href="index.html">Home</a>
-          <a href="about.html">About Us</a>
-          <a href="services.html">Services</a>
-          <a href="projects.html">Live Projects</a>
-          <a href="bb-sensex-delete-account.html">Delete Account</a>
-          <a href="contact.html">Contact Us</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="sitemap.xml">Sitemap</a>
+          <a href="llms.txt">AI Index</a>
+          <a href="mailto:official@aviraajdigitech.com">official@aviraajdigitech.com</a>
         </div>
       </div>
     </div>

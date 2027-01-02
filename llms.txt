@@ -25,7 +25,23 @@ Sitemap: https://aviraajdigitech.com/sitemap.xml
 - **Unofficial GTA 6 map, codes & guide companion:** [GTA 6 Map: Codes & Guide](https://aviraajdigitech.com/projects.html#gta-guide) — Package: `com.aviraaj.gta`. (Unofficial fan utility.)
 - **Independent public opinion polling app:** [JanMat Bharat](https://aviraajdigitech.com/projects.html#janmat) — Package: `com.indian.vote.machine` / https://janmatbharat.com. (Not affiliated with any government or election commission.)
 
-## Guides & Blog
+## Deep Per-App Handbooks (54,000+ Words Library)
+- [BB Sensex Options Trading Handbook](https://aviraajdigitech.com/blog/bb-sensex-options-trading-handbook.html)
+- [BullBear Market Stock Paper Trading Guide](https://aviraajdigitech.com/blog/bullbear-market-stock-paper-trading-guide.html)
+- [BearBull Crypto Simulator Complete Guide](https://aviraajdigitech.com/blog/bearbull-crypto-simulator-complete-guide.html)
+- [Wealth Planner Pro SIP & Retirement Guide](https://aviraajdigitech.com/blog/wealth-planner-pro-sip-retirement-guide.html)
+- [SSC Master CGL, GD 2026, CHSL, MTS & CPO Guide](https://aviraajdigitech.com/blog/ssc-master-cgl-gd-chsl-mts-cpo-guide.html)
+- [Railway Master RRB NTPC, Group D, ALP, JE & RPF Guide](https://aviraajdigitech.com/blog/railway-master-rrb-ntpc-group-d-alp-guide.html)
+- [USPass DMV, CDL & Civics 2027 Complete Guide](https://aviraajdigitech.com/blog/uspass-dmv-cdl-civics-2027-complete-guide.html)
+- [Aviraaj QR, Visiting Cards & Offline Scanner Guide](https://aviraajdigitech.com/blog/aviraaj-qr-upi-business-card-scanner-guide.html)
+- [Ant Warriors Colony RTS Strategy Guide](https://aviraajdigitech.com/blog/ant-warriors-colony-rts-strategy-guide.html)
+- [Logic Maze 3-in-1 Brain Puzzle Guide](https://aviraajdigitech.com/blog/logic-maze-3in1-brain-puzzle-guide.html)
+- [Missiles Blast Fighter Jets Dogfight Guide](https://aviraajdigitech.com/blog/missiles-blast-fighter-jets-dogfight-guide.html)
+- [AstroDraw AI Tarot & Rashifal Guide](https://aviraajdigitech.com/blog/astrodraw-ai-tarot-rashifal-guide.html)
+- [GTA 6 Map Codes & Guide Companion Handbook](https://aviraajdigitech.com/blog/gta-6-map-codes-guide-companion.html)
+- [JanMat Bharat Public Opinion Polling Guide](https://aviraajdigitech.com/blog/janmat-bharat-public-opinion-polling-guide.html)
+
+## Quick Overview Guides
 - [Best Paper Trading Apps in India (2027)](https://aviraajdigitech.com/blog/best-paper-trading-app-india-2027.html)
 - [BSE Sensex Options Paper Trading Guide](https://aviraajdigitech.com/blog/sensex-options-paper-trading-guide.html)
 - [Crypto Paper Trading for Beginners](https://aviraajdigitech.com/blog/crypto-paper-trading-beginners-guide.html)

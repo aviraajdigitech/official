@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aviraaj QR Complete Guide: UPI QR, 300-DPI Visiting Cards &amp; Offline Scanner</title>
+  <meta name="description" content="Practical guide to Aviraaj QR (com.aviraajdigitech.upiqr): all 7 QR Studio tabs, 6 300-DPI business card templates, offline CameraX + ZXing scanning, Photo Picker privacy, FLAG_SECURE, Diamonds math, and UPI safety checks.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://aviraajdigitech.com/blog/aviraaj-qr-upi-business-card-scanner-guide.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Aviraaj QR Complete Guide: UPI QR, 300-DPI Visiting Cards &amp; Offline Scanner">
+  <meta property="og:description" content="Master all 7 Studio tabs, print crisp 1050x600 and 600x1050 visiting cards, scan QR codes 100% offline, and verify UPI payments safely without interstitial ads.">
+  <meta property="og:url" content="https://aviraajdigitech.com/blog/aviraaj-qr-upi-business-card-scanner-guide.html">
+  <meta property="og:image" content="https://aviraajdigitech.com/assets/aviraaj-qr-feature.webp">
+
+  <link rel="icon" type="image/png" href="../assets/favicon-64.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"></noscript>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+  <link rel="stylesheet" href="../css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Aviraaj QR Complete Guide: UPI QR Codes, 300-DPI Visiting Cards & Offline Scanning",
+        "datePublished": "2027-01-02",
+        "dateModified": "2027-01-02",
+        "author": { "@type": "Organization", "name": "Aviraaj Digitech" },
+        "publisher": { "@type": "Organization", "name": "Aviraaj Digitech", "logo": { "@type": "ImageObject", "url": "https://aviraajdigitech.com/assets/aviraaj-qr-icon.webp" } },
+        "mainEntityOfPage": "https://aviraajdigitech.com/blog/aviraaj-qr-upi-business-card-scanner-guide.html",
+        "image": "https://aviraajdigitech.com/assets/aviraaj-qr-feature.webp"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Is Aviraaj QR a UPI payment app or bank wallet?", "acceptedAnswer": { "@type": "Answer", "text": "No. Aviraaj QR only creates standard UPI QR codes and parses scanned links locally on your device. It is not a bank, wallet, PSP, or payment processor and never handles money, bank logins, or UPI PINs." } },
+          { "@type": "Question", "name": "Do I need storage permission to scan a QR image from my gallery?", "acceptedAnswer": { "@type": "Answer", "text": "No on Android 10 and above. Aviraaj QR uses the system Android Photo Picker, which gives the app access only to the single image you choose without requesting broad storage access." } },
+          { "@type": "Question", "name": "What templates and resolutions does Biz Card Studio support?", "acceptedAnswer": { "@type": "Answer", "text": "Biz Card Studio includes 6 300-DPI templates: Obsidian Gold, Quiet Ivory, Corporate Split, Emerald Velvet, Mesh Gradient, and Crimson Ribbon, each available in Wide (1050x600) and Tall (600x1050) layouts with optional GSTIN and custom logo." } },
+          { "@type": "Question", "name": "How does the Diamonds system work in Aviraaj QR?", "acceptedAnswer": { "@type": "Answer", "text": "You start at 0 Diamonds. Copy and Preview are always free. You can earn +1 daily bonus Diamond or +10 Diamonds from an optional opt-in rewarded ad. PNG export costs 5 Diamonds, Share costs 5 Diamonds, PDF/Print costs 10 Diamonds, and 24-hour branding removal costs 25 Diamonds. There are zero interstitial ads." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="ambient-bg"><div class="ambient-blob-1"></div><div class="ambient-blob-2"></div><div class="bg-grid-pattern"></div></div>
+  <a href="https://wa.me/918410625142?text=Hello%20Aviraaj%20Digitech%2C%20I%20have%20a%20question%20about%20Aviraaj%20QR." target="_blank" rel="noopener noreferrer" class="floating-whatsapp-btn" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+  <header>
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="../index.html" class="brand-logo">
+          <div class="brand-icon-box">AR</div>
+          <div class="brand-text">
+            <span class="brand-name">AVIRAAJ</span>
+            <span class="brand-tagline">DIGITECH</span>
+          </div>
+        </a>
+
+        <div class="nav-pill-shell" id="navPillShell">
+          <ul class="nav-menu" id="navMenu">
+            <li><a href="../index.html" class="nav-link"><i class="fas fa-house"></i> Home</a></li>
+            <li><a href="../projects.html" class="nav-link"><i class="fas fa-grid-2"></i> Apps</a></li>
+            <li><a href="../exam-prep-apps.html" class="nav-link"><i class="fas fa-graduation-cap"></i> Exams</a></li>
+            <li><a href="../games.html" class="nav-link"><i class="fas fa-gamepad"></i> Games</a></li>
+            <li><a href="../blog.html" class="nav-link active"><i class="fas fa-book-open"></i> Blog</a></li>
+            <li><a href="../services.html" class="nav-link"><i class="fas fa-layer-group"></i> Services</a></li>
+            <li><a href="../about.html" class="nav-link"><i class="fas fa-compass"></i> About</a></li>
+          </ul>
+        </div>
+
+        <div class="nav-right-controls">
+          <button type="button" class="drop-switch" role="switch" aria-checked="false" aria-label="Toggle studio dark mode" title="Light / Obsidian theme">
+            <span class="drop-switch-icons" aria-hidden="true"><i class="fas fa-sun"></i><i class="fas fa-moon"></i></span>
+            <span class="drop-knob"></span>
+          </button>
+          <a href="../contact.html" class="nav-cta-btn"><i class="fas fa-paper-plane"></i> <span>Contact</span></a>
+          <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumbs"><a href="../index.html">Home</a> <span>/</span> <a href="../blog.html">Blog</a> <span>/</span> <span>Aviraaj QR Guide</span></div>
+        <span class="badge-tag green">Utility &amp; Privacy Guide • 2027</span>
+        <h1 class="page-hero-title" style="max-width:920px; margin:0 auto 0.9rem;">Aviraaj QR Complete Guide: <span class="text-gold-gradient">UPI QR Codes, 300-DPI Visiting Cards &amp; Offline Scanning</span></h1>
+        <p class="page-hero-subtitle">Published Jan 2, 2027 • By Aviraaj Digitech Editorial Team • 16 min read</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="article-layout">
+          <article class="article-card">
+            <p>Walk into a neighborhood pharmacy, a freelancer's studio, or a small manufacturing office anywhere in India and you will usually find the same messy workaround on the desk: a faded payment printout taped beside a cardboard box, a Wi-Fi password scribbled on a sticky note, and a stack of outdated visiting cards printed before the business changed its phone number or added a GSTIN. When people try to fix that using random free QR websites, they often run into forced sign-ups, blurry low-resolution PNGs that fail under tube lighting, expiring redirect links, or aggressive popup ads.</p>
+
+            <p><strong>Aviraaj QR</strong> (<code>com.aviraajdigitech.upiqr</code>) was built to replace that patchwork with a single, offline-capable Android toolkit. It packs seven focused generator tabs—including a 300-DPI visiting card studio—alongside a local CameraX + ZXing scanner, Android Photo Picker gallery scanning, and <code>FLAG_SECURE</code> screen-capture protection, with zero interstitial ads. This pillar guide walks through every tool, real-world shop and office workflow, print specification, permission decision, Diamonds calculation, troubleshooting check, and UPI safety habit you should know before putting a QR code in front of paying customers.</p>
+
+            <div class="article-toc">
+              <h4>Inside This Guide</h4>
+              <ol>
+                <li><a href="#seven-tabs">Overview of All 7 Studio Tabs</a></li>
+                <li><a href="#upi-qr">Tab 1: UPI QR &amp; Saved Profiles</a></li>
+                <li><a href="#url-qr">Tab 2: Link &amp; URL QR Codes</a></li>
+                <li><a href="#biz-card">Tab 3: Biz Card Studio (6 Templates, 300 DPI)</a></li>
+                <li><a href="#wifi-whatsapp">Tabs 4 &amp; 5: Wi-Fi &amp; WhatsApp Pre-Filled QRs</a></li>
+                <li><a href="#vcard-text">Tabs 6 &amp; 7: vCard 3.0 &amp; Custom Text QRs</a></li>
+                <li><a href="#scanner">Offline CameraX + ZXing Scanner &amp; Photo Picker</a></li>
+                <li><a href="#privacy-security">Privacy, Permissions &amp; FLAG_SECURE</a></li>
+                <li><a href="#diamonds">How the Diamonds System Works (No Interstitials)</a></li>
+                <li><a href="#safety-checklist">Non-Banking UPI Safety Checklist</a></li>
+                <li><a href="#troubleshooting">Print, Scan &amp; Lighting Troubleshooting</a></li>
+                <li><a href="#faq">Frequently Asked Questions</a></li>
+              </ol>
+            </div>
+
+            <h2 id="seven-tabs">1. All 7 Studio Tabs at a Glance</h2>
+            <p>Most QR utilities bury half their formats behind paid tiers or scatter them across confusing icons. Aviraaj QR organizes generation into seven direct Studio Tabs so you can move from a payment counter standee to a client contact card inside the same session without re-entering basic details or uploading anything to a remote server.</p>
+
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Studio Tab</th><th>Primary Use Case</th><th>Best Placed On</th><th>Offline Ready?</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>1. UPI QR</strong></td><td>Standard UPI payment URI with VPA validation &amp; saved profiles</td><td>Counter standees, invoices, delivery slips</td><td>Yes (100% local)</td></tr>
+                  <tr><td><strong>2. Link / URL QR</strong></td><td>Direct websites, catalogs, menus, Google Maps pins, review links</td><td>Flyers, packaging, posters, table tents</td><td>Yes (100% local)</td></tr>
+                  <tr><td><strong>3. Biz Card Studio</strong></td><td>6 300-DPI visiting card layouts with logo, GSTIN &amp; embedded QR</td><td>Pocket cards, WhatsApp shares, lanyards</td><td>Yes (100% local)</td></tr>
+                  <tr><td><strong>4. Wi-Fi QR</strong></td><td>WPA, WPA2, WPA3, WEP, Open &amp; Hidden network auto-join</td><td>Cafes, clinics, co-working desks, guest rooms</td><td>Yes (100% local)</td></tr>
+                  <tr><td><strong>5. WhatsApp QR</strong></td><td>Chat link with optional pre-filled message text</td><td>Storefronts, brochures, warranty cards</td><td>Yes (100% local)</td></tr>
+                  <tr><td><strong>6. vCard 3.0</strong></td><td>Structured contact save (name, phone, email, org, address)</td><td>Event badges, proposals, reception desks</td><td>Yes (100% local)</td></tr>
+                  <tr><td><strong>7. Custom Text</strong></td><td>Plain static notes, serial codes, instructions, gate pass text</td><td>Equipment labels, parcel inserts, study sheets</td><td>Yes (100% local)</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p>Every QR code generated in these tabs is <strong>static and local</strong>. That distinction matters more than most people realize. A "dynamic" QR code from a third-party SaaS platform encodes a shortener URL owned by that company; if the company changes pricing, goes offline, or expires your trial, every printed poster becomes useless overnight. Static codes created locally encode the real destination directly in the matrix, so a flyer you print today keeps working years from now as long as your UPI ID, website, or WhatsApp number remains active.</p>
+
+            <h2 id="upi-qr">2. Tab 1: UPI QR With VPA Validation &amp; Saved Profiles</h2>
+            <p>Typing a Virtual Payment Address (VPA) by hand sounds simple until a single missed dot or swapped letter sends a customer's scanner straight to an error screen—or worse, to a stranger's account. That is why the UPI QR tab pairs standard UPI URI formatting with built-in VPA validation and local profile storage.</p>
+
+            <h3>Practical Workflow for Merchants &amp; Freelancers</h3>
+            <ol>
+              <li><strong>Enter the exact VPA from your bank or UPI app.</strong> Double-check the prefix and handle suffix (the part after the <code>@</code> sign). The validator catches missing separators, stray spaces, and malformed characters before you even preview the code.</li>
+              <li><strong>Add a clear payee display name.</strong> Use the name customers actually recognize on the signboard outside your shop or on your invoice header, not an obscure abbreviation. When a buyer scans and sees a matching name inside their payment app, checkout hesitation drops immediately.</li>
+              <li><strong>Leave the amount blank for open counters, or lock it for fixed bills.</strong> A grocery counter or salon reception usually wants an open-amount standee so the buyer types the bill total. By contrast, a home baker selling a fixed-price box, a tuition teacher collecting monthly fees, or a freelancer issuing a single invoice can lock an exact rupee amount and short transaction note so customers do not miskey digits.</li>
+              <li><strong>Save multiple local profiles.</strong> Many small businesses maintain separate receiving accounts—say, one retail counter handle, one wholesale account, and one personal freelance VPA. Saving them locally lets you switch between profiles cleanly without typing addresses in front of waiting customers.</li>
+            </ol>
+
+            <p>Because Aviraaj QR stores those saved profiles strictly on your device, they stay off external databases. Just remember one critical habit: whenever you print a fixed or open UPI QR, always test-scan it once with your own UPI app and verify the registered legal name displayed by the bank network <em>before</em> laminating ten copies for the counter.</p>
+
+            <h2 id="url-qr">3. Tab 2: Link &amp; URL QR Codes That Actually Stay Clean</h2>
+            <p>URL QR codes look simple, yet bad links ruin more print campaigns than poor graphic design. When building a Link QR in Aviraaj QR, start with the shortest canonical HTTPS URL you control. Long tracking URLs packed with query parameters force the QR encoder to cram dozens of tiny modules into the same square area, making the code harder for budget phone cameras to lock onto from arm's length.</p>
+
+            <p>Good uses for Link QRs include a café menu PDF hosted on your domain, a direct product instruction page tucked inside hardware packaging, a portfolio page for photographers, or a direct booking link on a clinic door. Before printing, open the link on a phone connected to mobile data (not your office Wi-Fi) so you confirm it is publicly accessible, loads quickly, and does not redirect through a broken login wall. Always include the <code>https://</code> scheme so older Android camera apps recognize it immediately as a web link rather than plain text.</p>
+
+            <h2 id="biz-card">4. Tab 3: Biz Card Studio — 6 Templates at True 300 DPI</h2>
+            <p>Standard paper visiting cards still change hands at trade fairs, wholesale markets, builder sites, and client meetings, yet traditional cards often leave people manually typing phone numbers later. Biz Card Studio merges classic print typography with a crisp, scannable QR code on the same canvas so a prospect can either keep the card or scan straight into WhatsApp, a vCard contact, a UPI payment screen, or your website.</p>
+
+            <h3>The 6 Designer Templates</h3>
+            <p>Each template is tuned for a distinct industry tone rather than loud generic gradients:</p>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Template</th><th>Visual Character</th><th>Ideal Fit</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Obsidian Gold</strong></td><td>Deep dark canvas with refined gold accents</td><td>Founders, real estate advisors, jewelers, architects, executives</td></tr>
+                  <tr><td><strong>Quiet Ivory</strong></td><td>Warm light background with understated ink hierarchy</td><td>Clinics, chartered accountants, boutiques, studios, lawyers</td></tr>
+                  <tr><td><strong>Corporate Split</strong></td><td>Structured two-zone divider separating identity &amp; QR</td><td>B2B suppliers, agencies, IT consultants, logistics teams</td></tr>
+                  <tr><td><strong>Emerald Velvet</strong></td><td>Rich green base balanced with crisp light typography</td><td>Wellness practitioners, agri-businesses, financial planners, hospitality</td></tr>
+                  <tr><td><strong>Mesh Gradient</strong></td><td>Modern layered tonal surface for digital-first brands</td><td>Creators, designers, developers, D2C brands, event hosts</td></tr>
+                  <tr><td><strong>Crimson Ribbon</strong></td><td>Focused accent band drawing attention to brand details</td><td>Retail outlets, food brands, training centers, local services</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>Wide (1050×600) vs. Tall (600×1050) Formats</h3>
+            <p>All six templates render in true <strong>300-DPI print resolution</strong> across both orientations:</p>
+            <ul>
+              <li><strong>Wide (1050×600 px):</strong> Equivalent to a classic 3.5 × 2 inch horizontal visiting card at 300 DPI. Choose Wide when sending artwork to a local print shop, sliding cards into wallet pockets, or attaching a banner-style signature image to emails.</li>
+              <li><strong>Tall (600×1050 px):</strong> Equivalent to a 2 × 3.5 inch vertical card at 300 DPI. Choose Tall for WhatsApp sharing—vertical cards fill a mobile screen naturally without forcing the recipient to pinch-zoom—and for lanyards, event badges, or acrylic desk stands.</li>
+            </ul>
+
+            <h3>Adding Your GSTIN, Custom Logo &amp; Choosing the Right QR Action</h3>
+            <p>For Indian B2B transactions, printing your <strong>GSTIN</strong> directly on the card saves repetitive WhatsApp back-and-forth when buyers raise purchase orders or tax invoices. Pair it with a clean PNG logo (transparent background works best on Obsidian Gold, Emerald Velvet, and Mesh Gradient; dark-ink artwork reads sharpest on Quiet Ivory). Finally, decide what action the embedded QR should trigger: a <strong>vCard 3.0</strong> action is ideal for sales reps meeting new leads; a <strong>WhatsApp pre-filled QR</strong> fits service providers who close quotes in chat; a <strong>URL</strong> suits agencies showcasing portfolios; and a <strong>UPI QR</strong> turns a freelance card into an instant payment reference.</p>
+
+            <h2 id="wifi-whatsapp">5. Tabs 4 &amp; 5: Wi-Fi &amp; WhatsApp Pre-Filled QRs</h2>
+            <h3>Wi-Fi QR (WPA, WPA2, WPA3, WEP, Open &amp; Hidden)</h3>
+            <p>Repeating a twelve-character mixed-case Wi-Fi password ten times a day is tedious for front-desk staff and frustrating for guests. The Wi-Fi QR tab builds a standard <code>WIFI:</code> configuration payload covering <strong>WPA, WPA2, WPA3, WEP, Open (no password), and Hidden SSID</strong> networks.</p>
+            <ul>
+              <li><strong>Case sensitivity matters:</strong> Network names (SSIDs) are strictly case-sensitive. Verify spacing and capitalization directly from your router admin panel or phone Wi-Fi settings before generating.</li>
+              <li><strong>Hidden networks:</strong> If your office hides its SSID from public broadcast lists, toggle the Hidden flag so phones know to probe for the exact network name instead of silently failing to connect.</li>
+              <li><strong>Security tip:</strong> Create a separate <em>guest</em> Wi-Fi network on your router before placing a Wi-Fi QR on a public wall or café table. Never expose your internal office or CCTV LAN password to walk-in visitors. Also remember that a QR code stores the credentials in readable text inside the matrix—rotate your guest password periodically if you share the code widely.</li>
+            </ul>
+
+            <h3>WhatsApp Pre-Filled QR</h3>
+            <p>A plain phone number on a flyer creates friction: the customer has to unlock their phone, save your contact, wait for WhatsApp to refresh, and type an awkward opening message. A WhatsApp pre-filled QR opens the chat directly with a ready-made starter line like <em>"Hi, I saw your pamphlet and want a quote for AC servicing"</em> or <em>"Hello, please share today's menu."</em></p>
+            <p>Always include your full country code (for India, <code>91</code> followed by the 10-digit mobile number, with no spaces, dashes, or leading zeroes). Keep the pre-filled prompt short and polite—shorter strings produce cleaner, denser-free QR patterns that scan effortlessly even on matte paper or small product stickers.</p>
+
+            <h2 id="vcard-text">6. Tabs 6 &amp; 7: vCard 3.0 Contact &amp; Custom Text QRs</h2>
+            <h3>vCard 3.0 Contact QR</h3>
+            <p>When someone scans a vCard 3.0 QR, Android and iOS offer a native "Add to Contacts" prompt pre-populated with your full name, organization, job title, phone number, email, website, and street address. Why vCard 3.0 specifically? It hits the widest compatibility sweet spot across modern Android phones, iPhones, and older barcode readers without choking on bloated formatting.</p>
+            <p>Keep fields focused on information you actually want in a stranger's address book. Omitting redundant secondary notes keeps the matrix crisp and easy to print down to 2.5 cm × 2.5 cm on a conference badge or stationery corner.</p>
+
+            <h3>Custom Text QR</h3>
+            <p>The Custom Text tab is the quiet workhorse of the suite. Because it requires zero internet connection to read once scanned, it works brilliantly inside warehouses, basements, rural sites, and classrooms. Teams use it for equipment calibration notes, return-policy summaries on parcel inserts, Wi-Fi-free museum captions, asset ID numbers, or short internal checklists. Note that QR capacity grows denser quickly with long paragraphs—aim to keep custom text concise (under roughly 200–300 characters) when printing at compact sticker sizes.</p>
+
+            <h2 id="scanner">7. Offline CameraX + ZXing Scanner &amp; Zero-Permission Photo Picker</h2>
+            <p>Generating clean codes is only half the job; you also need a fast, calm way to read codes handed to you on paper or sent inside a WhatsApp screenshot. Aviraaj QR combines <strong>Android CameraX</strong> with <strong>ZXing</strong> decoding strictly on your phone's processor. There is no cloud decoding API, no frame upload, and no waiting for mobile data in an underground parking garage or weak-signal market lane.</p>
+
+            <p>Just as important is how gallery scanning works. Older scanner apps routinely ask for broad access to every photo and video on your phone just so you can decode one forwarded image. On <strong>Android 10 and above</strong>, Aviraaj QR uses the official system <strong>Android Photo Picker</strong>. That means the operating system—not the app—displays your gallery, hands over only the single image you explicitly tap, and grants <strong>zero storage permission</strong> to the app. On older Android 7–9 devices that predate the modern storage model, legacy <code>WRITE_EXTERNAL_STORAGE</code> (<code>maxSdkVersion="28"</code>) is declared strictly for saving exported PNG and PDF files locally.</p>
+
+            <p>When a scan completes, the app parses the payload locally and displays what type of content it found (a UPI URI, web link, Wi-Fi config, contact card, or plain text) so you can inspect the raw text before opening any external browser or payment app. Treat that inspection step as a reflex—never blindly auto-open shortened or unfamiliar URLs received on stickers pasted over legitimate signs.</p>
+
+            <h2 id="privacy-security">8. Privacy, Permissions &amp; FLAG_SECURE Screen-Capture Protection</h2>
+            <p>A QR studio handles sensitive everyday details: personal UPI IDs, home or office Wi-Fi keys, direct mobile numbers, and GSTIN-bearing business cards. Aviraaj QR is engineered around local-first boundaries disclosed in the <a href="../privacy.html#aviraaj-qr">Aviraaj QR Privacy Policy</a>:</p>
+            <ul>
+              <li><strong>No account or login:</strong> You never hand over an email address, phone OTP, or password to unlock the studio or scanner.</li>
+              <li><strong>Runtime camera consent only:</strong> <code>android.permission.CAMERA</code> is requested at the moment you tap Scan QR, with a plain in-app rationale. You can use all seven generator tabs without ever granting camera access.</li>
+              <li><strong>No sensitive background permissions:</strong> No Microphone, no GPS Location, no Contacts read, and no SMS access.</li>
+              <li><strong><code>FLAG_SECURE</code> screen-capture protection:</strong> Android's window-level <code>FLAG_SECURE</code> flag blocks unauthorized screenshots, screen recording, and Recent Apps preview thumbnails of your UPI IDs and visiting card previews. On Android 14+, the normal install-time <code>DETECT_SCREEN_CAPTURE</code> permission displays a friendly local notice if a capture attempt occurs.</li>
+              <li><strong>Local-only storage:</strong> Saved profiles, custom logos, card text, and Diamond balances remain inside local device storage. Aviraaj Digitech does not upload, inspect, or collect your VPAs, Wi-Fi passwords, or scan logs.</li>
+            </ul>
+
+            <div class="article-callout">
+              <strong>Why block screenshots inside a QR maker?</strong> If someone briefly borrows your phone, switches through the Recent Apps carousel, or shares their screen during a support call, a cached thumbnail can accidentally leak a saved payment ID, private Wi-Fi key, or draft business card. <code>FLAG_SECURE</code> closes that gap silently while still letting you export intentional, clean PNG and PDF files directly through the app's export controls.
+            </div>
+
+            <h2 id="diamonds">9. How the Diamonds System Works (Zero Interstitials)</h2>
+            <p>Nobody likes finishing a careful visiting card design only to get ambushed by a full-screen unskippable video popup with a microscopic close button. Aviraaj QR uses <strong>zero interstitial ads</strong>. It keeps only a clean anchored adaptive banner when online (which collapses away offline) plus an optional, transparent <strong>Diamonds</strong> system so core usage stays free without surprise interruptions.</p>
+
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Action</th><th>Diamond Cost / Reward</th><th>Notes</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Starting balance</td><td><strong>0 💎</strong></td><td>Fresh local install; no signup required</td></tr>
+                  <tr><td>Copy &amp; Preview</td><td><strong>Free (0 💎)</strong></td><td>Always free across all 7 Studio tabs</td></tr>
+                  <tr><td>Daily bonus claim</td><td><strong>+1 💎</strong></td><td>Available daily inside the app</td></tr>
+                  <tr><td>Optional rewarded ad (opt-in)</td><td><strong>+10 💎</strong></td><td>Only plays if you explicitly tap to watch</td></tr>
+                  <tr><td>Export HD PNG</td><td><strong>-5 💎</strong></td><td>High-resolution output ready for sharing or print</td></tr>
+                  <tr><td>Direct Share</td><td><strong>-5 💎</strong></td><td>Share generated QR or card through system sheet</td></tr>
+                  <tr><td>PDF / Print export</td><td><strong>-10 💎</strong></td><td>Print-friendly PDF layout for shops &amp; stands</td></tr>
+                  <tr><td>24-hour branding removal</td><td><strong>-25 💎</strong></td><td>Clean unbranded exports for a full 24 hours</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>Practical Examples of Diamond Planning</h3>
+            <p>Because you decide when to watch an optional rewarded ad, planning exports takes seconds. Need to export one HD PNG visiting card and share it with your print shop? That costs 5 + 5 = 10 Diamonds—one single opt-in rewarded ad (+10) covers both steps cleanly. Preparing a full unbranded counter pack with a 24-hour branding removal (-25), a PDF standee (-10), and a PNG card (-5)? That totals 40 Diamonds, easily earned over four optional rewarded videos or mixed with daily bonuses. And remember: virtual Diamonds have zero real-world monetary value, cannot be bought with real money or withdrawn, and are tracked locally on your device.</p>
+
+            <h2 id="safety-checklist">10. Non-Banking UPI Safety Checklist</h2>
+            <p>Let us be crystal clear about boundaries: <strong>Aviraaj QR is NOT a bank, wallet, payment service provider (PSP), or UPI app.</strong> It never connects to your bank account, never moves money, and never asks for your UPI PIN, OTP, CVV, or MPIN. Treat QR generation and QR scanning with the same street-smart verification habits you use for cash handling:</p>
+            <ol>
+              <li><strong>Check for sticker tampering on physical standees.</strong> Before paying at an unattended kiosk or busy counter, run a thumb lightly across the QR face. Fraudsters occasionally paste thin replacement stickers over legitimate merchant codes.</li>
+              <li><strong>Verify the registered banking name, not the poster text.</strong> Inside your actual UPI app after scanning, read the verified beneficiary name returned by the banking network aloud if you are paying a shopkeeper.</li>
+              <li><strong>Remember the core UPI rule: PINs send money, never receive it.</strong> If someone sends you a QR code on WhatsApp claiming you must scan and enter your UPI PIN to "receive a refund" or "accept a booking advance," close the chat—that is always a scam.</li>
+              <li><strong>Inspect raw scanned links before opening.</strong> In Aviraaj QR's offline scanner, glance at the parsed domain or VPA string. Be cautious with look-alike spellings, misspelled bank domains, or unexpected APK download prompts.</li>
+              <li><strong>Confirm payment inside your own bank/UPI app.</strong> Never treat a customer's edited screenshot or SMS text as proof of settlement; wait for your own UPI app history, soundbox alert, or bank notification.</li>
+              <li><strong>Keep personal and business VPAs clearly labeled.</strong> If you print a public card or flyer, consider using a dedicated business VPA instead of exposing a primary personal savings handle on thousands of handouts.</li>
+              <li><strong>Test every new print batch in real conditions.</strong> Scan a sample printout using two different phones (one budget Android device and one newer phone) under normal shop lighting before ordering acrylic plaques or laminated posters.</li>
+            </ol>
+
+            <h2 id="troubleshooting">11. Print, Scan &amp; Lighting Troubleshooting</h2>
+            <p>When a freshly printed QR code refuses to scan smoothly, the cause is almost always physical contrast, glare, or size—not the QR data itself. Use this quick diagnostic matrix before reprinting:</p>
+            <ul>
+              <li><strong>Glossy lamination glare:</strong> Bright tube lights above a retail counter create white specular patches on glossy plastic sleeves. Switch to <em>matte</em> lamination or tilt the standee 15–20 degrees back.</li>
+              <li><strong>Too little white border (quiet zone):</strong> Every QR matrix needs an empty margin around all four sides so the scanner can detect the three corner finder squares. Avoid trimming stickers flush against the dark modules or placing dark borders right up against the matrix.</li>
+              <li><strong>Printing too small for the viewing distance:</strong> A reliable field rule is roughly a 10:1 distance-to-size ratio. A code scanned from 30 cm (arm's length at a desk) should be at least 3 cm square; a poster scanned from 1 meter across a counter should be at least 10 cm square.</li>
+              <li><strong>Inverted dark-on-light contrast issues:</strong> While modern CameraX + ZXing handles many stylish combinations, dark modules on a light background always decode fastest in dim corridors and on older budget phones. Keep strong brightness contrast between foreground squares and background canvas.</li>
+              <li><strong>Camera refuses to focus close up:</strong> Many phones struggle closer than 12–15 cm. Pull back slightly, tap the screen to refocus, or wipe fingerprints off the rear camera lens—a surprisingly common fix at busy food counters.</li>
+              <li><strong>Logo covering too much data:</strong> When uploading a custom logo on Biz Card Studio, keep it clean, legible, and compact so surrounding modules remain sharp when scaled down onto a 3.5 × 2 inch card.</li>
+            </ul>
+
+            <h2>12. Aviraaj QR vs. Generic Web QR Generators</h2>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Feature</th><th>Aviraaj QR (Android)</th><th>Typical Free Web QR Site</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Link permanence</td><td>Static local QR (never expires via SaaS)</td><td>Often dynamic redirects that expire after trial</td></tr>
+                  <tr><td>Offline scanning &amp; creation</td><td>100% on-device CameraX + ZXing</td><td>Requires internet; often uploads images</td></tr>
+                  <tr><td>UPI VPA validation &amp; profiles</td><td>Built-in validation &amp; local saved profiles</td><td>Rarely supported; manual URI hacks</td></tr>
+                  <tr><td>300-DPI Visiting Card Studio</td><td>6 templates, Wide &amp; Tall, GSTIN &amp; logo</td><td>Usually paid upsell or watermarked 72 DPI</td></tr>
+                  <tr><td>Gallery permission model</td><td>Android Photo Picker (zero storage perm 10+)</td><td>File upload to remote servers</td></tr>
+                  <tr><td>Screen-capture defense</td><td><code>FLAG_SECURE</code> built in</td><td>Not available in mobile browser</td></tr>
+                  <tr><td>Interstitial popup ads</td><td>Zero interstitial ads</td><td>Frequent full-screen popups &amp; redirects</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h2 id="faq">13. Frequently Asked Questions</h2>
+            <h3>Does Aviraaj QR work without internet?</h3>
+            <p>Yes. All seven Studio tabs and the CameraX + ZXing scanner operate 100% locally on your Android phone with no internet required. When offline, the anchored banner simply collapses out of the way. You only need an active connection if you choose to watch an optional opt-in rewarded ad to earn Diamonds.</p>
+
+            <h3>Why does the app ask for Camera permission only when I tap Scan?</h3>
+            <p>Following least-privilege design, Aviraaj QR never demands camera access on launch. People who only want to create a visiting card or print a Wi-Fi poster never need to grant it, and scanners receive a clear on-screen rationale at the exact moment they tap Scan QR.</p>
+
+            <h3>Can I remove the small branding mark for client prints?</h3>
+            <p>Yes. Spending 25 virtual Diamonds unlocks 24 hours of clean branding removal for your exports—ideal when printing a batch of customer-facing standees or agency visiting cards.</p>
+
+            <h3>Are my saved UPI IDs, logos, or scanned links sent to Aviraaj Digitech servers?</h3>
+            <p>No. Everything stays local inside your device storage. You can reset local data anytime via Android App Info (Clear Storage) or by uninstalling the app. For full details, review the <a href="../privacy.html#aviraaj-qr">Aviraaj QR Privacy Policy</a>.</p>
+
+            <div class="article-callout blue">
+              <strong>Important Notice:</strong> Aviraaj QR (<code>com.aviraajdigitech.upiqr</code>) is a local QR generation, visiting card design, and offline scanning utility built by Aviraaj Digitech. It is not a bank, payment service provider (PSP), wallet, or UPI app, and never processes payments or handles UPI PINs. Always verify recipient details inside your own banking or UPI app before authorizing any transfer. Virtual Diamonds carry zero real-money value.
+            </div>
+          </article>
+
+          <aside class="article-sidebar">
+            <div class="sidebar-card" style="text-align:center;">
+              <img src="../assets/aviraaj-qr-icon.webp" alt="Aviraaj QR App Icon" width="96" height="96" loading="lazy" decoding="async" style="width:88px; height:88px; border-radius:20px; margin:0 auto 0.85rem; box-shadow:var(--shadow-md);">
+              <h4>Aviraaj QR</h4>
+              <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:1rem;">7-in-1 QR Studio, 6 300-DPI Biz Card templates &amp; offline CameraX scanner. Zero interstitials.</p>
+              <div style="display:flex; flex-direction:column; gap:0.6rem;">
+                <a href="https://play.google.com/store/apps/details?id=com.aviraajdigitech.upiqr" target="_blank" rel="noopener noreferrer" class="btn-primary-3d" style="width:100%; font-size:0.88rem; padding:0.7rem;"><i class="fab fa-google-play"></i> Google Play</a>
+                <a href="../aviraaj-qr.html" class="btn-secondary-glass" style="width:100%; justify-content:center;">App Overview Page</a>
+                <a href="../privacy.html#aviraaj-qr" class="btn-secondary-glass" style="width:100%; justify-content:center;">Privacy Policy</a>
+              </div>
+            </div>
+            <div class="sidebar-card">
+              <h4>Quick Specs</h4>
+              <ul style="list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:0.55rem; font-size:0.85rem; color:var(--text-muted);">
+                <li><strong>Package:</strong> <code>com.aviraajdigitech.upiqr</code></li>
+                <li><strong>Studio Tabs:</strong> 7 (all local)</li>
+                <li><strong>Card DPI:</strong> 300 DPI (Wide &amp; Tall)</li>
+                <li><strong>Gallery Scan:</strong> Photo Picker (Android 10+)</li>
+                <li><strong>Protection:</strong> <code>FLAG_SECURE</code></li>
+                <li><strong>Interstitial Ads:</strong> None (0)</li>
+              </ul>
+            </div>
+            <div class="sidebar-card">
+              <h4>More Pillar Guides</h4>
+              <ul style="list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:0.65rem; font-size:0.87rem;">
+                <li><a href="astrodraw-ai-tarot-rashifal-guide.html" style="color:var(--text-dark); text-decoration:none; font-weight:600;">AstroDraw AI Tarot &amp; Rashifal →</a></li>
+                <li><a href="gta-6-map-codes-guide-companion.html" style="color:var(--text-dark); text-decoration:none; font-weight:600;">GTA 6 Companion Guide →</a></li>
+                <li><a href="janmat-bharat-public-opinion-polling-guide.html" style="color:var(--text-dark); text-decoration:none; font-weight:600;">JanMat Bharat Polling Guide →</a></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-brand">
+          <div style="display:flex; align-items:center; gap:0.7rem;">
+            <div class="brand-icon-box" style="width:36px; height:36px; font-size:1.05rem;">AR</div>
+            <h3>AVIRAAJ DIGITECH</h3>
+          </div>
+          <p>D-U-N-S® registered software studio crafting FinTech simulators, exam prep banks, privacy-first utilities, and offline Android games.</p>
+          <div class="footer-badge"><i class="fas fa-globe" style="color:#60A5FA;"></i> D-U-N-S® Registered Organization</div>
+          <div class="footer-socials">
+            <a href="https://wa.me/918410625142" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="mailto:official@aviraajdigitech.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <a href="../blog.html" aria-label="Blog"><i class="fas fa-book-open"></i></a>
+            <a href="../llms.txt" aria-label="AI Directory"><i class="fas fa-robot"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>FinTech &amp; Trading</h4>
+          <ul class="footer-links">
+            <li class="footer-link"><a href="../bb-sensex.html">BB Sensex Paper Trading</a></li>
+            <li class="footer-link"><a href="../paper-trading.html">BullBear Market</a></li>
+            <li class="footer-link"><a href="../crypto-simulator.html">BearBull Crypto Simulator</a></li>
+            <li class="footer-link"><a href="../projects.html#wealth-planner">Wealth Planner Pro</a></li>
+            <li class="footer-link"><a href="../projects.html#paisabook">PaisaBook (Upcoming)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Exam Prep &amp; Tools</h4>
+          <ul class="footer-links">
+            <li class="footer-link"><a href="../ssc-previous-year-paper-download.html">SSC Master PYQ Papers</a></li>
+            <li class="footer-link"><a href="../railway-rrb-pyq-paper-download.html">Railway Master PYQ</a></li>
+            <li class="footer-link"><a href="../us-dmv-cdl-civics-practice-test-2027.html">USPass DMV &amp; Civics 2027</a></li>
+            <li class="footer-link"><a href="../aviraaj-qr.html">Aviraaj QR Studio</a></li>
+            <li class="footer-link"><a href="../projects.html#astrodraw">AstroDraw AI</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Games &amp; Guides</h4>
+          <ul class="footer-links">
+            <li class="footer-link"><a href="../games.html#ant-warriors">Ant Warriors RTS</a></li>
+            <li class="footer-link"><a href="../games.html#logic-maze">Logic Maze 3-in-1</a></li>
+            <li class="footer-link"><a href="../games.html#missiles-blast">Missiles Blast Jets</a></li>
+            <li class="footer-link"><a href="../projects.html#gta-guide">GTA 6 Map &amp; Guide</a></li>
+            <li class="footer-link"><a href="../blog.html">All Blog Guides (19)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company &amp; Legal</h4>
+          <ul class="footer-links">
+            <li class="footer-link"><a href="../about.html">About Studio</a></li>
+            <li class="footer-link"><a href="../services.html">Engineering Services</a></li>
+            <li class="footer-link"><a href="../privacy.html">Privacy Policy (All Apps)</a></li>
+            <li class="footer-link"><a href="../bb-sensex-privacy-policy.html">BB Sensex Policy</a></li>
+            <li class="footer-link"><a href="../bb-sensex-delete-account.html" style="color:#F87171;">BB Sensex Delete Account</a></li>
+            <li class="footer-link"><a href="../terms.html">Terms of Service</a></li>
+            <li class="footer-link"><a href="../contact.html">Support Desk</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2027 Aviraaj Digitech. All rights reserved. D-U-N-S® Registered Organization.</div>
+        <div class="footer-legal-links">
+          <a href="../privacy.html">Privacy</a>
+          <a href="../terms.html">Terms</a>
+          <a href="../sitemap.xml">Sitemap</a>
+          <a href="../llms.txt">AI Index</a>
+          <a href="mailto:official@aviraajdigitech.com">official@aviraajdigitech.com</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>
